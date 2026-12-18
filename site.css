@@ -17,6 +17,10 @@ header .btn,.inside .btn,.home .primary{border-radius:6px}
 .dark .more:hover{color:white}
 .home #equipment>.limit>.more{margin-bottom:20px}
 .home #equipment h2{margin-bottom:8px}
+.home #hero:not(.interactive){height:var(--unit)}
+.home #hero:not(.interactive) #machine{cursor:default}
+.home .catalog:has(#groups[hidden]){grid-template-columns:minmax(0,760px)}
+.home #delivery img,.home #grain img,.home #samples img{height:auto}
 .home #delivery .more,.home #scenes .more,.selected-quote{margin-top:16px}
 .home #spec .more{margin-left:15px}
 .home .scene{width:100%}
@@ -156,6 +160,7 @@ dd{margin:0;font-weight:750}
 .flow li .mark{margin-bottom:32px}
 .flow li .mark:before{order:1;flex:1;height:1px}
 .campus .split{margin-top:38px;gap:4vw}
+.campus .twins{align-items:start}
 .inside figure img{aspect-ratio:auto;object-fit:contain}
 .inside figcaption{color:var(--muted)}
 .stats div{border-top:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:15px;padding:14px 0;text-align:right}

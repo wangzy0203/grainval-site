@@ -6,7 +6,15 @@
  ['Paddy Separation','Gravity paddy separator returns unhusked grains automatically to the husker for consistent brown-rice feed.',[431,416,111],[444,405,35,-.14,.49,341]],
  ['Jet-Air Whitening','High-pressure airflow cools the milling chamber, discharges fine bran cleanly, and improves head-rice finish.',[369,803,185],[388,821,118,.139,.12,320]]
  ];
+ const references=[
+  [475,1048,'GV-RM15T intake hopper and destoning unit'],
+  [366,790,'GV-RM15T rubber-roll husker and controls'],
+  [554,456,'GV-RM15T gravity paddy separator'],
+  [627,805,'GV-RM15T jet-air rice whitener']
+ ];
  const menu=$('#menu'),mobile=matchMedia('(max-width:759px)');
+ $('#hero').classList.add('interactive');
+ $('#explore').hidden=menu.hidden=false;
  function toggle(v){$('#nav').classList.toggle('open',v);menu.setAttribute('aria-expanded',v);menu.setAttribute('aria-label',v?'Close menu':'Open menu')}
  menu.onclick=()=>toggle(!$('#nav').classList.contains('open'));
  document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
@@ -64,7 +72,12 @@
   index=i;hover=-1;$('#title').textContent=stages[i][0];$('#description').textContent=stages[i][1];$('#index').textContent='Stage 0'+(i+1);
   mode=fall?2:1;section=i+1;time=0;playing=!reduced.matches;
   story.classList.toggle('section',!fall);story.classList.toggle('photo',fall);
-  $('#reference').hidden=!fall;if(fall)$('#reference').src=img('stage'+section);
+  const reference=$('#reference');
+  reference.hidden=!fall;
+  if(fall){
+   [reference.width,reference.height,reference.alt]=references[i];
+   reference.src=img('stage'+section)
+  }
   $('#disclosure').textContent=fall?'3D preview unavailable in this browser. Showing reference photo.':'Internal view is a schematic illustration, not a CAD drawing.';
   canvas.tabIndex=fall?-1:0;syncPlay();rotate();if(el)focus($('#back'))
  }
@@ -227,7 +240,10 @@
   if((animate||moving)&&!pending)pending=requestAnimationFrame(frame)
  }
  function fallback(){
-  fall=true;render=null;machine.classList.remove('live');$('#poster').src=img(1);
+  fall=true;render=null;machine.classList.remove('live');
+  const poster=$('#poster');
+  [poster.width,poster.height]=productSizes[1];
+  poster.src=img(1);
   reset.hidden=true;canvas.tabIndex=-1;
   $('#notice').textContent='3D preview unavailable in this browser. Showing reference photo.';
   if(index>=0)inspect(index);request()

@@ -6,6 +6,7 @@
  }
  if(!one('#story')){
   const menu=one('#menu'),nav=one('#nav');
+  menu.hidden=false;
   const toggle=open=>{
    menu.setAttribute('aria-expanded',open);
    menu.setAttribute('aria-label',open?'Close menu':'Open menu');
@@ -50,6 +51,7 @@
   const photo=q('#mainimage');
   photo.width=button.dataset.width;
   photo.height=button.dataset.height;
+  if(button.dataset.alt)photo.alt=button.dataset.alt;
   photo.src=button.dataset.img;
   for(const item of thumbs)item.setAttribute('aria-pressed',button===item);
  };
