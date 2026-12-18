@@ -1,0 +1,28 @@
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+AddType image/webp .webp
+AddType image/svg+xml .svg
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+ RewriteEngine On
+ RewriteCond %{HTTP_HOST} ^(www\.)?grainval\.com(:[0-9]+)?$ [NC]
+ RewriteCond %{HTTPS} !=on
+ RewriteCond %{HTTP:X-Forwarded-Proto} !^https [NC]
+ RewriteRule ^ https://grainval.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+<IfModule mod_brotli.c>
+ AddOutputFilterByType BROTLI_COMPRESS text/html text/css application/javascript text/javascript image/svg+xml application/xml text/xml
+</IfModule>
+<IfModule !mod_brotli.c>
+ <IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml text/xml
+ </IfModule>
+</IfModule>
+<IfModule mod_headers.c>
+ <FilesMatch "\.(css|js|webp|svg)$">
+  Header set Cache-Control "public, max-age=604800"
+ </FilesMatch>
+ <FilesMatch "\.html$">
+  Header set Cache-Control "no-cache"
+ </FilesMatch>
+</IfModule>
