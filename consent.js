@@ -1,5 +1,6 @@
 'use strict';
 (() => {
+  if (document.getElementById('cookie-panel')) return;
   const key = 'grainval.analytics.v1';
   const lifetime = 180 * 86400000;
   const panel = document.createElement('div');
@@ -35,7 +36,8 @@
 
   const canonical = document.querySelector('link[rel="canonical"]').href;
   const status = panel.querySelector('#cookie-status');
-  let disabled = false, viewed = false, timer, frame, send, pending = [];
+  let disabled = false, suspended = false, timer, frame, send, pending = [];
+  let view = 'idle', inFlight, deadline, retry;
 
   function read() {
     if (disabled) return null;
@@ -61,14 +63,17 @@
   }
 
   function stop() {
+    clearTimeout(deadline);
+    clearTimeout(retry);
+    if (view === 'queued') view = 'cancelled';
     const old = frame;
     frame = send = null;
     pending = [];
     old?.remove();
   }
 
-  function start(until) {
-    if (frame) return;
+  function start(until, retried = false) {
+    if (frame || suspended) return;
     const current = frame = document.createElement('iframe');
     current.hidden = true;
     current.title = 'Analytics';
@@ -79,18 +84,53 @@
       return current === frame && choice?.allow && choice.until === until;
     };
     current.allowed = allowed;
+    // A queued view belongs to this grant. A dispatched view belongs to the
+    // document, even if the user withdraws while the browser is sending it.
+    const attempt = {};
+    function progress(next) {
+      if (view === 'sent' || view === next || (inFlight && inFlight !== attempt)) return;
+      if (current !== frame) {
+        if (inFlight !== attempt) return;
+        inFlight = null;
+        view = next;
+        if (next === 'failed' && frame?.allowed() && !suspended) {
+          stop();
+          sync();
+        }
+        return;
+      }
+      inFlight = next === 'sending' ? attempt : null;
+      clearTimeout(deadline);
+      clearTimeout(retry);
+      view = next;
+      if (view === 'failed' && !retried) {
+        // Allow an immediate tag fallback, then retry once in a fresh frame.
+        retry = setTimeout(() => {
+          if (!allowed() || suspended || view !== 'failed') return;
+          stop();
+          start(until, true);
+        }, 1000);
+      }
+    }
+    if (view !== 'sent' && view !== 'sending') {
+      view = 'queued';
+      pending.push('page_view');
+      deadline = setTimeout(() => {
+        if (current !== frame) return;
+        const recover = !retried && allowed();
+        stop();
+        view = 'failed';
+        if (recover) start(until, true);
+      }, 15000);
+    }
     current.onload = () => {
-      if (!allowed()) return;
-      send = current.contentWindow.startAnalytics?.(canonical, allowed);
-      if (!send) return;
+      if (!allowed() || send) return;
+      send = current.contentWindow.startAnalytics?.(canonical, allowed, progress);
+      if (!send) return progress('failed');
       for (const name of pending) send(name);
       pending = [];
     };
     document.body.append(current);
-    if (!viewed) {
-      viewed = true;
-      pending.push('page_view');
-    }
   }
 
   function sync() {
@@ -116,6 +156,10 @@
   }
 
   function choose(allow) {
+    if (allow && frame?.allowed() && view !== 'failed') {
+      sync();
+      return;
+    }
     const value = JSON.stringify({allow, until: Date.now() + lifetime});
     try {
       localStorage.setItem(key, value);
@@ -168,10 +212,17 @@
   window.addEventListener('storage', event => {
     if (event.key === key || event.key === null) sync();
   });
-  // Let the tag flush on pagehide. Check the stored grant again on every
-  // transport and when restoring a document from the back/forward cache.
+  // Cancel unissued work before caching. Keep an active tag available to flush
+  // already requested actions on navigation, subject to the live grant check.
+  window.addEventListener('pagehide', () => {
+    suspended = true;
+    if (view === 'queued' || view === 'failed' || !frame?.allowed()) stop();
+  });
   window.addEventListener('pageshow', event => {
-    if (event.persisted) { sync(); }
+    if (event.persisted) {
+      suspended = false;
+      sync();
+    }
   });
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden && (!!frame !== !!read()?.allow)) sync();
