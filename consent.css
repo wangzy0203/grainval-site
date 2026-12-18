@@ -1,0 +1,27 @@
+#cookie-panel {
+  background:#fff;
+  color:var(--ink);
+  border-block:1px solid #1c1f232a;
+  padding:22px var(--edge);
+  display:flex;
+  gap:16px 32px;
+  justify-content:space-between;
+  align-items:center;
+  font:600 14px/1.55 Manrope,Arial,sans-serif;
+}
+#cookie-panel h2 {font-size:21px;letter-spacing:-.035em;margin:0 0 8px}
+#cookie-panel p {max-width:80ch;margin:0;font:inherit;color:#454b51}
+#cookie-panel #cookie-status {margin-top:8px;font-size:13px}
+#cookie-panel summary,#cookie-settings {text-decoration:underline;text-underline-offset:4px}
+#cookie-panel summary {color:var(--ochre);padding:10px 0;font-size:15px}
+#cookie-panel details p {margin-bottom:12px}
+#cookie-actions {display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:none}
+#cookie-actions button {background:var(--ink);color:white;border-radius:6px;padding:9px 16px}
+#cookie-actions button:hover {background:var(--ochre)}
+#cookie-settings {font-size:14px;justify-content:start}
+@media(max-width:900px) {
+  #cookie-panel {align-items:stretch;flex-direction:column;gap:6px}
+  #cookie-actions {max-width:380px}
+  #cookie-actions button {padding:8px 4px;font-size:13px}
+}
+#cookie-panel details[open]::details-content {max-height:none}
