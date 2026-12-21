@@ -1,0 +1,307 @@
+/* /about/ only. Keep the content column clear of the shared desktop dock. */
+.about-page {
+  --about-gutter: clamp(20px, 2vw, 32px);
+  --about-block: clamp(28px, 2.9vw, 48px);
+  --about-body: clamp(15px, 1.11vw, 17px);
+}
+@media (min-width: 760px) {
+  .about-page :is(.band, footer.dark, #cookie-panel) {
+    padding-right: max(var(--edge), 104px);
+  }
+}
+.about-page main :is(ul, ol) { margin: 0; padding: 0; list-style: none; }
+.about-page main p {
+  margin: 10px 0 0;
+  font: 400 var(--about-body)/1.58 Manrope, Arial, sans-serif;
+  text-wrap: pretty;
+}
+.about-page main .about-lead {
+  max-width: 92ch;
+  margin: 16px 0 var(--about-block);
+  font-size: clamp(16px, 1.26vw, 20px);
+  text-wrap: balance;
+}
+.about-page .about-workshops .about-lead { max-width: none; }
+.about-term { white-space: nowrap; }
+.about-page .mark { margin-bottom: 12px; }
+.about-page main h3 { font-size: clamp(20px, 1.58vw, 26px); line-height: 1.24; }
+.about-page .about-hero { padding-top: clamp(36px, 3.3vw, 62px); }
+.about-page h1 { font-size: clamp(40px, 4.52vw, 76px); }
+.about-page .about-hero .about-lead {
+  max-width: 106ch;
+  margin-bottom: clamp(24px, 2.2vw, 36px);
+  font-size: clamp(17px, 1.3vw, 21px);
+}
+.about-page main .about-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1.32fr 1.11fr 1.12fr;
+  padding-block: clamp(18px, 1.6vw, 26px);
+  margin-bottom: var(--about-gutter);
+  border-block: 1px solid var(--rule);
+}
+.about-metrics li { padding-right: 12px; }
+.about-metrics li + li { border-left: 1px solid var(--rule); padding-left: var(--about-gutter); }
+.about-metrics li:last-child { padding-right: 0; }
+.about-metrics b {
+  display: block;
+  font-weight: 580;
+  font-size: clamp(31px, 3vw, 50px);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+}
+.about-metrics span {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: clamp(13px, 1vw, 16px);
+}
+.about-campus {
+  display: grid;
+  grid-template-columns: 1.94fr 1fr;
+  gap: 24px var(--about-gutter);
+}
+.about-campus figure { align-self: stretch; }
+.about-page main .about-campus img { object-fit: cover; aspect-ratio: 2.12; }
+.about-page .about-overview h2 { font-size: clamp(25px, 1.93vw, 32px); line-height: 1.16; }
+@media (min-width: 1120px) {
+  .about-campus .about-primary { grid-row: span 2; display: flex; flex-direction: column; }
+  .about-page main .about-primary img { flex: 1; height: 0; }
+}
+
+/* Fabrication hall and cyclone bay lead the six 4:3 process photographs. */
+.about-gallery, .about-logistics {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--about-block) var(--about-gutter);
+}
+.about-gallery article { grid-column: span 2; }
+.about-gallery article:nth-child(-n+2), .about-logistics article { grid-column: span 3; }
+.about-page main :is(.about-gallery, .about-logistics) img { object-fit: cover; aspect-ratio: 4/3; }
+.about-page main .about-gallery article:nth-child(-n+2) img,
+.about-page main .about-logistics img { aspect-ratio: 1.66; }
+.about-page main .about-gallery article:nth-child(2) img { object-position: 50% 39%; }
+.about-gallery h3, .about-logistics h3 { margin-top: 18px; }
+.about-gallery h3 {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 12px;
+}
+.about-gallery h3 > span[aria-hidden] {
+  color: var(--ochre);
+  font: 700 14px/1.2 Menlo, Consolas, monospace;
+  letter-spacing: .03em;
+}
+.about-page .about-gallery article:nth-child(-n+2) h3,
+.about-page .about-logistics h3 { font-size: clamp(22px, 1.76vw, 29px); }
+@supports (grid-template-rows: subgrid) {
+  .about-gallery article, .about-stages article, .about-warranty article {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .about-stages article { grid-row: span 2; }
+}
+
+/* Inspection and verification. */
+.about-stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--about-block);
+}
+.about-stages h3 > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 22px;
+  font: 700 18px/1.2 Menlo, Consolas, monospace;
+  color: #ecc15e;
+}
+.about-stages h3 > span:first-child::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+.about-stages h3 { max-width: 27ch; }
+.about-audit {
+  display: grid;
+  grid-template-columns: 1fr 2.22fr;
+  gap: var(--about-gutter);
+  align-items: center;
+  margin-top: var(--about-block);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--gold);
+  padding: var(--about-gutter);
+}
+.about-page main .about-audit p { margin: 0; }
+
+/* Factory records. The only published sources are non-interactive thumbnails. */
+.about-credentials { --plaque-height: clamp(70px, 6.94vw, 104px); }
+.about-record {
+  display: grid;
+  grid-template-columns: 1.22fr 1fr;
+  gap: var(--about-block);
+  align-items: center;
+  border-top: 1px solid var(--rule);
+  padding-block: var(--about-gutter);
+}
+.about-record:last-child { padding-bottom: 0; }
+.about-page .about-record h3 { font-size: clamp(22px, 1.8vw, 30px); }
+.about-record strong { color: var(--ink); font-weight: 760; }
+.about-page main .about-timeline { margin-top: 22px; }
+.about-timeline li {
+  display: grid;
+  grid-template-columns: 9.4em 1fr;
+  position: relative;
+  padding: 0 0 13px 20px;
+  font-size: clamp(14px, 1.04vw, 16px);
+  line-height: 1.54;
+}
+.about-timeline li:last-child { padding-bottom: 0; }
+.about-timeline li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .55em;
+  width: 7px;
+  height: 7px;
+  background: var(--gold);
+}
+.about-timeline li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: calc(.55em + 7px);
+  bottom: -.55em;
+  border-left: 1px solid var(--rule);
+}
+.about-timeline b { color: var(--ochre); }
+.about-page main .about-timeline p { font-size: inherit; line-height: inherit; margin: 0; }
+.about-plaques {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: center;
+  gap: clamp(8px, 1vw, 16px);
+}
+.about-honors {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: calc(5 * var(--plaque-height));
+  justify-self: center;
+}
+.about-ratings { grid-template-columns: repeat(4, auto); }
+.about-patents { grid-template-columns: repeat(6, auto); }
+.about-plaques, .about-page main .about-plaques img {
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
+.about-page main .about-plaques img {
+  height: var(--plaque-height);
+  width: auto;
+  object-fit: contain;
+}
+
+/* Shipping, support and inquiry. */
+.about-page main .about-checks {
+  margin-top: var(--about-block);
+  border-bottom: 1px solid var(--rule);
+}
+.about-checks li {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--about-gutter);
+  padding: 22px 0;
+  border-top: 1px solid var(--rule);
+}
+.about-page .about-checks h3 { display: flex; gap: 16px; font-size: clamp(17px, 1.32vw, 21px); }
+.about-checks h3::before {
+  content: "";
+  flex: none;
+  width: 13px;
+  height: 7px;
+  border: solid var(--ochre);
+  border-width: 0 0 2px 2px;
+  transform: translateY(.21em) rotate(-45deg);
+}
+.about-page main .about-checks p { margin: 0; }
+.about-warranty {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 1.35vw, 24px);
+  margin-top: var(--about-block);
+}
+.about-warranty article {
+  background: white;
+  padding: clamp(20px, 1.8vw, 32px);
+  border-top: 2px solid var(--gold);
+}
+.about-warranty svg { width: 32px; height: 32px; margin-bottom: 24px; color: var(--ochre); stroke-width: 1.45; }
+.about-page .banner p { max-width: 70ch; }
+.about-page .banner .actions { flex: none; margin: 0; }
+.about-page .banner .outline { flex-direction: row-reverse; gap: 10px; }
+
+@media (min-width: 760px) and (max-width: 1119px) {
+  .about-campus { grid-template-columns: 1.38fr 1fr; }
+  .about-page main .about-primary img { aspect-ratio: 1.86; }
+  .about-page main .about-campus figure:nth-child(2) img { aspect-ratio: 1.348; }
+  .about-overview { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 2fr; gap: var(--about-gutter); }
+  .about-page main .about-overview p { margin: 0; }
+  .about-timeline li { grid-template-columns: 1fr; gap: 3px; }
+  .about-page .about-gallery h3 { font-size: 19px; gap: 9px; }
+  .about-page .about-gallery article:nth-child(-n+2) h3 { font-size: 21px; }
+}
+@media (max-width: 1119px) {
+  .about-page main .about-metrics { grid-template-columns: 1fr 1.35fr 1fr 1fr; }
+  .about-warranty { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-page .banner { display: block; }
+  .about-page .banner .actions { margin-top: 22px; }
+}
+@media (max-width: 949px) {
+  .about-page main .about-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 22px; }
+  .about-metrics li:nth-child(odd) { border: 0; padding-left: 0; }
+  .about-metrics li:nth-child(even) { padding-right: 0; }
+  .about-gallery article { grid-column: span 3; }
+  .about-stages, .about-audit, .about-record, .about-checks li { grid-template-columns: 1fr; }
+  .about-page .about-stages h3 { max-width: none; }
+  .about-stages h3 > span:first-child { margin-bottom: 12px; }
+  .about-page .about-audit, .about-page .about-checks li { gap: 10px; }
+  .about-record { gap: 22px; padding-block: 28px; }
+  .about-credentials { --plaque-height: 90px; }
+  .about-checks li { padding-block: 18px; }
+}
+@media (max-width: 759px) {
+  .about-page .band { padding-block: 48px; }
+  .about-page .about-hero { padding-top: 28px; }
+  .about-page h1 { font-size: clamp(30px, 8.65vw, 48px); line-height: 1.09; }
+  .about-page main .about-lead { font-size: 16px; line-height: 1.52; }
+  .about-page .about-hero .about-lead { margin: 14px 0 20px; font-size: 16px; }
+  .about-metrics b { font-size: clamp(23px, 6.6vw, 32px); }
+  .about-metrics span { font-size: 12px; line-height: 1.4; margin-top: 5px; }
+  .about-page main .about-metrics { row-gap: 18px; padding-block: 16px; }
+  .about-metrics li + li { padding-left: 14px; }
+  .about-metrics li:nth-child(odd) { padding-left: 0; }
+  .about-campus { grid-template-columns: minmax(0, 1fr); }
+  .about-page main .about-campus img { aspect-ratio: 1.79; }
+  .about-campus figcaption { font-size: 12px; margin-top: 8px; }
+  .about-page .about-overview h2 { font-size: 24px; }
+  .about-page .about-gallery article, .about-page .about-logistics article { grid-column: 1 / -1; }
+  .about-gallery h3, .about-logistics h3 { margin-top: 14px; }
+  .about-page .about-gallery article:nth-child(-n+2) h3, .about-page .about-logistics h3 { font-size: 21px; }
+  .about-page main .about-gallery article:nth-child(-n+2) img,
+  .about-page main .about-logistics img { aspect-ratio: 1.46; }
+  .about-page main .about-gallery p { margin-top: 7px; }
+  .about-timeline li { grid-template-columns: 1fr; gap: 3px; padding-bottom: 16px; }
+  .about-credentials { --plaque-height: clamp(54px, 17.4vw, 90px); }
+  .about-plaques { gap: 7px; }
+  .about-patents { grid-template-columns: repeat(4, auto); }
+  .about-page .banner .btn { margin-top: 0; }
+}
+@media (max-width: 600px) {
+  .about-warranty { grid-template-columns: 1fr; }
+  .about-warranty article { padding: 22px; }
+  .about-warranty svg { width: 27px; height: 27px; margin-bottom: 16px; }
+}
+@media (max-width: 359px) {
+  .about-page .banner .btn { gap: 7px; padding-inline: 12px; }
+  .about-metrics b { font-size: 21px; }
+}
