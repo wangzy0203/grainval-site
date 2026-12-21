@@ -16,6 +16,15 @@
   document.addEventListener('click',event=>{if(!menu.contains(event.target))toggle(false)});
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
  }
+ const qcQuote=one('.qc-quote[href="#inquiry"]');
+ if(qcQuote)qcQuote.addEventListener('click',event=>{
+  const target=one('#prepared:not([hidden])')||one('#inquiry');
+  if(!target)return;
+  event.preventDefault();
+  target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
+  if(target.id==='inquiry')one('#selection')?.focus({preventScroll:true});
+  else target.focus({preventScroll:true});
+ });
 })();
 
 (()=>{

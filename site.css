@@ -302,3 +302,35 @@ address{font-style:normal;margin-top:8px}
  td:last-child:before{content:none}
  td:last-child a{width:100%;justify-content:space-between}
 }
+/* Quick contact floating dock (desktop right) & sticky bottom bar (mobile) */
+.quick-contact{position:fixed;z-index:15;right:14px;top:56%;translate:0 -50%;display:flex;flex-direction:column;gap:6px;width:74px;padding:6px;border-radius:12px;background:rgba(28,31,35,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 12px 30px rgba(28,31,35,.24),0 0 0 1px rgba(255,255,255,.14);transition:opacity .2s var(--ease),visibility .2s var(--ease)}
+.quick-contact .qc-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;min-height:58px;padding:9px 4px;border-radius:8px;font-size:11px;font-weight:750;line-height:1.18;letter-spacing:-.01em;text-align:center;text-decoration:none}
+.quick-contact .qc-btn svg{width:20px;height:20px;flex:none}
+.quick-contact .qc-wa{background:rgba(255,255,255,.07);color:#f4f2ee}
+.quick-contact .qc-wa svg{color:#25d366}
+.quick-contact .qc-quote{background:var(--gold);color:#161718}
+.quick-contact .qc-quote svg{color:#161718}
+html.lock .quick-contact{opacity:0;visibility:hidden;pointer-events:none}
+@media(hover:hover){
+ .quick-contact .qc-wa:hover{background:#293038;color:#fff}
+ .quick-contact .qc-wa:hover svg{color:#3ae279}
+ .quick-contact .qc-quote:hover{background:#dea822;color:#161718}
+}
+@media(max-width:759px){
+ :root{--dock-h:calc(60px + env(safe-area-inset-bottom,0px))}
+ html{scroll-padding-bottom:calc(16px + var(--dock-h))}
+ .home{--unit:max(calc(100svh - var(--dock-h)),490px)}
+ footer.dark{padding-bottom:calc(24px + var(--dock-h))}
+ .quick-contact{left:0;right:0;top:auto;bottom:0;translate:none;width:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));border-radius:0;background:rgba(250,249,246,.96);border-top:1px solid var(--rule);box-shadow:0 -6px 20px rgba(28,31,35,.10)}
+ .quick-contact .qc-btn{flex-direction:row;min-height:44px;padding:0 12px;gap:8px;font-size:14px;line-height:1.2}
+ .quick-contact .qc-btn svg{width:19px;height:19px}
+ .quick-contact .qc-wa{background:var(--ink);color:#fff}
+ .quick-contact .qc-quote{background:var(--gold);color:#161718}
+}
+@media(max-width:359px){
+ .quick-contact{gap:6px;padding-inline:8px}
+ .quick-contact .qc-btn{font-size:13px;gap:6px;padding:0 8px}
+}
+@media print{
+ .quick-contact{display:none}
+}
