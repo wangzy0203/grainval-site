@@ -3,15 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src data:; form-action 'none'; connect-src 'none'; frame-src 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com; media-src 'self' file:; script-src 'self' file: https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; style-src 'self' file: 'unsafe-inline'; font-src data:; form-action 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; frame-src 'self'; base-uri 'none'">
 <title>Contact &amp; Get a Quote | GRAINVAL</title>
 <meta name="description" content="Request a quotation from GRAINVAL for grain milling, drying, or dehulling equipment. Email sales@grainval.com or message WhatsApp +86 175 0399 6333.">
 <link rel="canonical" href="https://grainval.com/contact/">
+<link rel="alternate" hreflang="en" href="https://grainval.com/contact/">
+<link rel="alternate" hreflang="ru" href="https://grainval.com/ru/contact/">
+<link rel="alternate" hreflang="fr" href="https://grainval.com/fr/contact/">
+<link rel="alternate" hreflang="x-default" href="https://grainval.com/contact/">
 <meta property="og:title" content="Contact &amp; Get a Quote | GRAINVAL">
 <meta property="og:description" content="Request a quotation from GRAINVAL for grain milling, drying, or dehulling equipment. Email sales@grainval.com or message WhatsApp +86 175 0399 6333.">
 <meta property="og:url" content="https://grainval.com/contact/">
 <meta property="og:image" content="https://grainval.com/assets/img/fac-079.webp">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="GRAINVAL">
 <meta property="og:image:alt" content="Production campus and yard overview">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,10 +29,54 @@
 <link rel="stylesheet" href="../media/type.css">
 <link rel="stylesheet" href="../base.css">
 
-<link rel="stylesheet" href="../site.css?v=20261221-contact">
-<script defer src="../site.js?v=20261221-contact"></script>
-<link rel="stylesheet" href="/consent.css">
-<script defer src="/consent.js"></script>
+<link rel="stylesheet" href="../site.css?v=20261223-c1">
+<script defer src="../site.js?v=20261223-c1"></script>
+<script defer src="../analytics.js?v=20261223-c1"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://grainval.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact & Get a Quote",
+      "item": "https://grainval.com/contact/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact & Get a Quote | GRAINVAL",
+  "url": "https://grainval.com/contact/",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://grainval.com/#organization",
+    "name": "GRAINVAL",
+    "url": "https://grainval.com/",
+    "email": "sales@grainval.com",
+    "telephone": "+86-175-0399-6333",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Xingyang, Zhengzhou",
+      "addressRegion": "Henan",
+      "addressCountry": "CN"
+    },
+    "logo": "https://grainval.com/media/primary-horizontal-light.svg"
+  }
+}
+</script>
 </head>
 <body class="inside">
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -38,16 +87,31 @@
  <symbol id="loop" viewBox="0 0 24 24"><path d="M8 5 3 10l5 5M4 10h10a5 5 0 0 1 0 10H9"/></symbol>
  <symbol id="bars" viewBox="0 0 24 24"><path d="M3 9h18M3 15h18"/></symbol>
 </svg>
-<header id="top"><a href="../" class="logo" aria-label="GRAINVAL Home"><img src="../media/primary-horizontal-light.svg" width="200" height="64" alt="GRAINVAL" loading="lazy" decoding="async"></a><nav id="nav"><a href="../products/" class="" >Products</a><a href="../solutions/" class="" >Solutions</a><a href="../about/" class="" >About Us</a><a href="../resources/" class="" >Resources</a><a href="../contact/" class="" aria-current="page">Contact</a></nav><a href="../contact/" class="btn quote" >Get a quote<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a>
- <button id="menu" aria-expanded="false" aria-label="Open menu" aria-controls="nav"><svg aria-hidden="true"><use href="#bars"/></svg></button></header>
-<main><section class="band white"><div class="bound"><small class="mark">Contact</small><h1>Get a Quote</h1><p>Share your crop, target capacity, and destination port. Complete the form below to send directly by email or WhatsApp.</p><div class="inquiry"><div><form id="inquiry" method="post"><label class="wide">Selected machine or solution<input id="selection" name="selection" placeholder="e.g. GV-RM15T, Rice Milling Line, or Product Catalog" maxlength="220"><span aria-hidden="true" class="example">e.g. GV-RM15T, Rice Milling Line, or Product Catalog</span></label><label class="">Raw crop<select id="crop" name="crop"><option value="">Select crop</option><option>Paddy</option><option>Maize</option><option>Wheat</option><option>Peanuts</option><option>Pulses / Lentils</option><option>Sunflower / Pumpkin Seeds</option><option>Other / Multiple</option></select></label><label class="">Target capacity<input id="capacity" name="capacity" placeholder="e.g. 600–800 kg/h, 15 TPD, or 10 ton/batch" maxlength="220"><span aria-hidden="true" class="example">e.g. 600–800 kg/h, 15 TPD, or 10 ton/batch</span></label><label class="">Power standard<input id="power" name="power" placeholder="e.g. 380V 50Hz, 220V 60Hz, or Diesel" maxlength="220"><span aria-hidden="true" class="example">e.g. 380V 50Hz, 220V 60Hz, or Diesel</span></label><label class="">Destination country / port<input id="destination" name="destination" placeholder="e.g. Jakarta, Indonesia or Mombasa, Kenya" maxlength="220"><span aria-hidden="true" class="example">e.g. Jakarta, Indonesia or Mombasa, Kenya</span></label><label class="">Your name<input id="name" name="name" placeholder="Full name" maxlength="220"></label><label class="">Email or WhatsApp<input id="reply" name="reply" placeholder="How we should reply" maxlength="220"></label><label class="wide">Project notes<textarea id="notes" name="notes" placeholder="Workshop height, moisture, heat source, or mixed-container models" rows="4" maxlength="1000"></textarea></label><div class="wide"><p hidden id="invalid" role="alert">Please enter your name or a contact email/WhatsApp so we can reply.</p>
-<button class="btn primary">Prepare inquiry<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></button><p class="note">No account required. Preparing the form generates a formatted summary you can send via your email app, WhatsApp, or copy.</p></div></form>
-<div id="prepared" hidden tabindex="-1"><h2>Your inquiry summary</h2><pre></pre>
+<header id="top"><a href="../" class="logo" aria-label="GRAINVAL Home"><img src="../media/primary-horizontal-light.svg" width="200" height="64" alt="GRAINVAL" decoding="async"></a><nav id="nav"><a href="../products/">Products</a><a href="../solutions/">Solutions</a><a href="../cases/">Cases</a><a href="../guides/">Guides</a><a href="../service/">Service</a><a href="../about/">About Us</a><a href="../resources/">Resources</a><span class="lang-switch" aria-label="Language"><a href="../contact/" lang="en" hreflang="en" aria-current="true">EN</a><a href="../ru/contact/" lang="ru" hreflang="ru">RU</a><a href="../fr/contact/" lang="fr" hreflang="fr">FR</a></span></nav><a href="../contact/" class="btn quote">Get a quote<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><button id="menu" aria-expanded="false" aria-label="Open menu" aria-controls="nav"><svg aria-hidden="true"><use href="#bars"/></svg></button></header>
+<main><section class="band white"><div class="bound">
+<div class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> / Contact &amp; Get a Quote</div>
+<small class="mark">Contact</small>
+<h1>Get a Quote</h1>
+<p>Share your crop, target capacity, and destination port. Submit the form directly to our sales team, or send by email or WhatsApp.</p>
+<div class="inquiry"><div>
+<form id="inquiry" action="/api/inquiry.php" method="post" data-clarity-mask="true" data-subject-prefix="GRAINVAL · Inquiry" data-sending-label="Sending inquiry..." data-rate-limit-msg="Too many submissions from this connection. Please wait 15 minutes or contact sales@grainval.com directly.">
+<label class="hp-field" aria-hidden="true">Website<input id="website_hp" name="website_hp" type="text" tabindex="-1" autocomplete="off" data-clarity-mask="true"></label>
+<label class="wide">Selected machine or solution<input id="selection" name="selection" data-clarity-mask="true" placeholder="e.g. GV-RM15T, Rice Milling Line, or Product Catalog" maxlength="220"><span aria-hidden="true" class="example">e.g. GV-RM15T, Rice Milling Line, or Product Catalog</span></label>
+<label>Raw crop<select id="crop" name="crop" data-clarity-mask="true"><option value="">Select crop</option><option>Paddy</option><option>Maize</option><option>Wheat</option><option>Peanuts</option><option>Pulses / Lentils</option><option>Sunflower / Pumpkin Seeds</option><option>Other / Multiple</option></select></label>
+<label>Target capacity<input id="capacity" name="capacity" data-clarity-mask="true" placeholder="e.g. 600–800 kg/h, 15 TPD, or 10 ton/batch" maxlength="220"><span aria-hidden="true" class="example">e.g. 600–800 kg/h, 15 TPD, or 10 ton/batch</span></label>
+<label>Power standard<input id="power" name="power" data-clarity-mask="true" placeholder="e.g. 380V 50Hz, 220V 60Hz, or Diesel" maxlength="220"><span aria-hidden="true" class="example">e.g. 380V 50Hz, 220V 60Hz, or Diesel</span></label>
+<label>Destination country / port<input id="destination" name="destination" data-clarity-mask="true" placeholder="e.g. Jakarta, Indonesia or Mombasa, Kenya" maxlength="220"><span aria-hidden="true" class="example">e.g. Jakarta, Indonesia or Mombasa, Kenya</span></label>
+<label>Your name<input id="name" name="name" data-clarity-mask="true" placeholder="Full name" maxlength="220"></label>
+<label>Email or WhatsApp<input id="reply" name="reply" data-clarity-mask="true" placeholder="How we should reply" maxlength="220" required></label>
+<label class="wide">Project notes<textarea id="notes" name="notes" data-clarity-mask="true" placeholder="Workshop height, moisture, heat source, or mixed-container models" rows="4" maxlength="1000"></textarea></label>
+<div class="wide"><p hidden id="invalid" role="alert" data-default-msg="Please enter your email address or WhatsApp number so our team can reply.">Please enter your email address or WhatsApp number so our team can reply.</p>
+<button type="submit" class="btn primary">Send inquiry<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></button><p class="note">Your inquiry goes directly to sales@grainval.com. You can also send via your email app, WhatsApp, or copy the summary.</p></div>
+</form>
+<div id="prepared" hidden tabindex="-1" data-success-heading="Inquiry received" data-success-msg="Your inquiry has been recorded under reference {id}. Our sales team responds within 24 to 48 hours." data-fallback-heading="Your inquiry summary" data-fallback-msg="Direct submission is unavailable right now. Use Email, WhatsApp, or Copy summary below to send your inquiry directly."><h2>Your inquiry summary</h2><p id="inquiry-status" class="inquiry-status" role="status" hidden></p><pre data-clarity-mask="true"></pre>
 <div class="actions"><a id="email" class="btn primary">Send via Email<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><a id="whatsapp" class="btn">Send via WhatsApp<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a>
-<button id="copy" class="btn outline">Copy summary</button><button id="modify">Edit details</button></div></div></div><aside><h2>Direct contact</h2><small>Email</small><a href="mailto:sales@grainval.com" class="" >sales@grainval.com</a><small>WhatsApp</small><a href="https://wa.me/8617503996333" class="" >+86 175 0399 6333</a><small>Location</small><address>Xingyang, Zhengzhou, Henan, China</address><div class="steps"><article><h3>01 Review requirements</h3><p>We check your raw crop, target capacity, power standard, and workshop conditions.</p></article><article><h3>02 Sizing &amp; quotation</h3><p>You receive a matched configuration, reference packing estimate, and formal quotation.</p></article><article><h3>03 Production &amp; dispatch</h3><p>Manufacturing, no-load inspection (loaded test per order agreement), and export crating.</p></article></div></aside></div></div></section>
+<button type="button" id="copy" class="btn outline" data-copy="Copy summary" data-copied="Copied">Copy summary</button><button type="button" id="modify">Edit details</button></div></div>
+</div><aside><h2>Direct contact</h2><small>Email</small><a href="mailto:sales@grainval.com">sales@grainval.com</a><small>Phone</small><a href="tel:+8617503996333">+86 175 0399 6333</a><small>WhatsApp</small><a href="https://wa.me/8617503996333">+86 175 0399 6333</a><small>Location</small><address>Xingyang, Zhengzhou, Henan, China</address><div class="steps"><article><h3>01 Review requirements</h3><p>We check your raw crop, target capacity, power standard, and workshop conditions.</p></article><article><h3>02 Sizing &amp; quotation</h3><p>You receive a matched configuration, reference packing estimate, and formal quotation.</p></article><article><h3>03 Production &amp; dispatch</h3><p>Manufacturing, no-load inspection (loaded test per order agreement), and export crating.</p></article></div></aside></div></div></section>
 </main>
-<footer class="dark"><div class="bound"><div class="signature"><a href="../" class="logo" aria-label="GRAINVAL Home"><img src="../media/primary-horizontal-dark.svg" width="200" height="64" alt="GRAINVAL" loading="lazy" decoding="async"></a><strong>Engineered for Clean Yield.</strong><p>Commercial compact grain milling, drying, and dehulling machinery for regional mills, cooperatives, and agricultural distributors.</p></div>
- <div class="columns"><div><b>Products</b><a href="../products/" class="" >All Equipment</a><a href="../products/?scenario=rice-milling" class="" >Rice Milling &amp; Paddy Drying</a><a href="../products/?scenario=maize-wheat-milling" class="" >Maize Milling, Grits &amp; Wheat Flour</a><a href="../products/?scenario=peanuts-pulses-cleaning" class="" >Peanuts, Pulses &amp; Grain Cleaning</a><a href="../products/#aux" class="" >Auxiliaries &amp; Spare Parts</a></div><div><b>Solutions</b><a href="../solutions/" class="" >Solutions Overview</a><a href="../solutions/rice-milling/" class="" >Rice Milling Line</a><a href="../solutions/maize-wheat-milling/" class="" >Maize &amp; Wheat Milling Line</a><a href="../solutions/peanuts-pulses-cleaning/" class="" >Peanuts, Pulses &amp; Cleaning Line</a></div><div><b>Company</b><a href="../about/" class="" >About Us</a><a href="../resources/" class="" >Resources &amp; Catalog</a><a href="../contact/" class="" >Get a quote</a></div><div><b>Contact</b><a href="mailto:sales@grainval.com" class="" >sales@grainval.com</a><a href="https://wa.me/8617503996333" class="" >+86 175 0399 6333 (WhatsApp)</a><address>Xingyang, Zhengzhou, Henan, China</address></div></div>
- <div class="bottom">© 2026 GRAINVAL. All rights reserved.<a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a></div></div></footer>
+<footer class="dark"><div class="bound"><div class="signature"><a href="../" class="logo" aria-label="GRAINVAL Home"><img src="../media/primary-horizontal-dark.svg" width="200" height="64" alt="GRAINVAL" loading="lazy" decoding="async"></a><strong>Engineered for Clean Yield.</strong><p>Commercial compact grain milling, drying, and dehulling machinery for regional mills, cooperatives, and agricultural distributors.</p></div><div class="columns"><div><b>Products</b><a href="../products/">All Equipment</a><a href="../products/?scenario=rice-milling">Rice Milling &amp; Paddy Drying</a><a href="../products/?scenario=maize-wheat-milling">Maize Milling, Grits &amp; Wheat Flour</a><a href="../products/?scenario=peanuts-pulses-cleaning">Peanuts, Pulses &amp; Grain Cleaning</a><a href="../demos/">2D Process Demos</a><a href="../products/#aux">Auxiliaries &amp; Spare Parts</a></div><div><b>Solutions &amp; Guides</b><a href="../solutions/">Solutions Overview</a><a href="../solutions/rice-milling/">Rice Milling Line</a><a href="../solutions/maize-wheat-milling/">Maize &amp; Wheat Milling Line</a><a href="../solutions/peanuts-pulses-cleaning/">Peanuts, Pulses &amp; Cleaning Line</a><a href="../guides/">Engineering Guides</a><a href="../cases/">Reference Cases</a></div><div><b>Company &amp; Support</b><a href="../about/">About Us</a><a href="../service/">Service &amp; Spare Parts</a><a href="../dealers/">Distributors &amp; Dealers</a><a href="../resources/">Resources &amp; Catalog</a><a href="../contact/">Get a quote</a></div><div><b>Contact</b><a href="mailto:sales@grainval.com">sales@grainval.com</a><a href="tel:+8617503996333">+86 175 0399 6333 (Phone)</a><a href="https://wa.me/8617503996333">+86 175 0399 6333 (WhatsApp)</a><address>Xingyang, Zhengzhou, Henan, China</address><div class="footer-langs"><a href="../contact/" lang="en" aria-current="true">English</a><a href="../ru/contact/" lang="ru">Русский</a><a href="../fr/contact/" lang="fr">Français</a></div></div></div><div class="bottom">© 2026 GRAINVAL. All rights reserved.<a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a></div></div></footer>
 <aside id="quick-contact" class="quick-contact" aria-label="Quick contact"><a class="qc-btn qc-wa" href="https://wa.me/8617503996333" target="_blank" rel="noopener noreferrer" aria-label="Chat with GRAINVAL on WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3a8.5 8.5 0 1 1 15.7-4.5Z"/><path d="M9.2 8.7c.2-.3.5-.3.8-.1l1.1 1c.2.2.2.6 0 .9l-.6.7c.6 1 1.4 1.8 2.4 2.4l.7-.6c.3-.2.7-.2.9 0l1 1.1c.2.3.2.6-.1.8-.6.6-1.6.8-2.6.4-2.1-.8-3.9-2.6-4.7-4.7-.4-1-.2-2 .4-2.6Z"/></svg><span>WhatsApp</span></a><a class="qc-btn qc-quote" href="#inquiry" aria-label="Request a quote from GRAINVAL"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4.5 5.5h15a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9.5l-4.5 3.5v-3.5h-.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z"/><path d="M8.5 9.8h7M8.5 13h4.5"/></svg><span>Get a quote</span></a></aside>
 </body></html>

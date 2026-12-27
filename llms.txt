@@ -1,0 +1,45 @@
+# GRAINVAL
+
+> Commercial compact grain milling, paddy drying, maize and wheat flour milling, and peanut, pulse, and specialty grain dehulling and gravity grading machinery. Manufactured at a shared heavy mechanical base in Xingyang, Zhengzhou, Henan, China.
+
+- Website: https://grainval.com/
+- Email: sales@grainval.com
+- WhatsApp: +86 175 0399 6333 (https://wa.me/8617503996333)
+- Location: Xingyang, Zhengzhou, Henan, China
+- Full technical reference: https://grainval.com/llms-full.txt
+- Product Catalog PDF (Web Edition, 3.8 MB): https://grainval.com/assets/pdf/GRAINVAL-Product-Catalog-Edition-01-Web.pdf
+
+## Core Processing Scenarios
+- [Rice Milling & Paddy Drying](https://grainval.com/solutions/rice-milling/): 2–15 ton/batch low-temperature recirculating dryers (`GV-DR03`, `GV-DR06`, `GV-DR12`) and 15–30 TPD compact combined rice mills (`GV-RM15T`, `GV-RM30T`).
+- [Maize Milling, Grits & Wheat Flour](https://grainval.com/solutions/maize-wheat-milling/): Dry degermination maize plants (`GV-MG20T`, `GV-MG05`) and two-deck steel-frame wheat flour mills (`GV-FM25T`, `GV-FM10T`).
+- [Peanuts, Pulses & Specialty Grain Dehulling & Grading](https://grainval.com/solutions/peanuts-pulses-cleaning/): Dual-stage peanut shelling (`GV-SHP25`), sunflower/pumpkin seed impact dehulling (`GV-SHC1`), dry pulse peeling (`GV-SHB1`), and multi-zone gravity separation (`GV-CLG5`).
+
+## Ten Flagship Models (With 2D Process Principle Demos)
+- [GV-RM15T](https://grainval.com/products/gv-rm15t/): 15 TPD Combined Compact Rice Mill Plant (600–800 kg/h, 22–26 kW)
+- [GV-RM30T](https://grainval.com/products/gv-rm30t/): 20–30 TPD Compact Auto Rice Milling Line (1.0–1.5 t/h, 38–55 kW)
+- [GV-DR12](https://grainval.com/products/gv-dr12/): Standard Low-Temp Batch Recirculating Grain Dryer (10–15 ton/batch, 9–15 kW; biomass/diesel/gas/heat pump)
+- [GV-MG20T](https://grainval.com/products/gv-mg20t/): 15–30 TPD Compact Auto Maize Milling Plant (700–1,300 kg/h, 45–85 kW)
+- [GV-FM25T](https://grainval.com/products/gv-fm25t/): 20–30 TPD Steel-Frame Compact Flour Mill Plant (800–1,300 kg/h, 55–85 kW)
+- [GV-MG05](https://grainval.com/products/gv-mg05/): Commercial Dry Maize Dehuller & Grits Machine (450–700 kg/h, 11–15 kW or 18–24 HP diesel)
+- [GV-SHP25](https://grainval.com/products/gv-shp25/): Commercial Peanut Cleaning & Shelling Unit (1.0–3.5 t/h, 7.5–15 kW or 15–24 HP diesel)
+- [GV-SHC1](https://grainval.com/products/gv-shc1/): Compact Sunflower & Pumpkin Seed Dehulling Unit (300–1,000 kg/h, 7.5–18.5 kW)
+- [GV-SHB1](https://grainval.com/products/gv-shb1/): Dry Pulse & Lentil Peeling Machine (300–800 kg/h, 7.5–15 kW)
+- [GV-CLG5](https://grainval.com/products/gv-clg5/): Gravity Seed & Grain Separator (3.0–10.0 t/h, 7.5–15 kW)
+
+## Demos, Guides & Trust Sections
+- [2D Process Principle Demos Hub](https://grainval.com/demos/): All 10 narrated 2D cutaway animations with transcripts.
+- [Engineering Guides](https://grainval.com/guides/):
+  - [Low-Temperature Batch Paddy Drying & Fissure Control](https://grainval.com/guides/paddy-batch-drying-head-rice-yield/)
+  - [Selecting a 15–30 TPD Compact Rice Milling Line](https://grainval.com/guides/compact-rice-mill-15-30-tpd-selection/)
+  - [Workshop Layout, Power Sizing & Dust Control for Maize, Wheat & Peanut Lines](https://grainval.com/guides/maize-wheat-peanut-line-site-power-planning/)
+  - [Wear-Parts Inspection Intervals & 1–2 Year Export Spares Checklist](https://grainval.com/guides/grain-mill-wear-parts-export-spares-checklist/)
+- [Service, Warranty & Spare Parts](https://grainval.com/service/): 12-month core non-wear warranty, complimentary first wear-parts kit, 24–48h support, lifetime factory-cost spares.
+- [Reference Operating Cases](https://grainval.com/cases/): Six typical crop-matched commercial line configurations.
+- [Regional Distributors & Mixed-Container Program](https://grainval.com/dealers/): 20GP/40HQ mixed loads for Southeast Asia, Africa, and Central Asia.
+- [About Manufacturing Base](https://grainval.com/about/): Shared manufacturing base founded in 1973, 3 campuses (100,000 m² total land), 400+ employees.
+- [Resources & Catalog Download](https://grainval.com/resources/)
+- [Contact & Quotation](https://grainval.com/contact/)
+
+## Multilingual Core Portals
+- Russian (`ru`): [Home](https://grainval.com/ru/) | [Products](https://grainval.com/ru/products/) | [Contact](https://grainval.com/ru/contact/)
+- French (`fr`): [Accueil](https://grainval.com/fr/) | [Équipements](https://grainval.com/fr/products/) | [Contact & Devis](https://grainval.com/fr/contact/)

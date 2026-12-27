@@ -3,15 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src data:; form-action 'none'; connect-src 'none'; frame-src 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com; media-src 'self' file:; script-src 'self' file: https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; style-src 'self' file: 'unsafe-inline'; font-src data:; form-action 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; frame-src 'self'; base-uri 'none'">
 <title>GRAINVAL | Commercial Grain Milling &amp; Drying Machinery</title>
 <meta name="description" content="Explore GRAINVAL equipment for rice milling, paddy drying, maize and wheat milling, and dehulling. View the GV-RM15T rice mill in 3D.">
 <link rel="canonical" href="https://grainval.com/">
+<link rel="alternate" hreflang="en" href="https://grainval.com/">
+<link rel="alternate" hreflang="ru" href="https://grainval.com/ru/">
+<link rel="alternate" hreflang="fr" href="https://grainval.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://grainval.com/">
 <meta property="og:title" content="GRAINVAL | Commercial Grain Milling &amp; Drying Machinery">
 <meta property="og:description" content="Explore GRAINVAL equipment for rice milling, paddy drying, maize and wheat milling, and dehulling. View the GV-RM15T rice mill in 3D.">
 <meta property="og:url" content="https://grainval.com/">
 <meta property="og:image" content="https://grainval.com/media/opening.webp">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="GRAINVAL">
 <meta property="og:image:alt" content="GRAINVAL GV-RM15T compact rice mill with a feed hopper and elevators">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,11 +28,56 @@
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./media/type.css">
 <link rel="stylesheet" href="./base.css">
-<link rel="stylesheet" href="studio.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://grainval.com/#organization", "name": "GRAINVAL", "url": "https://grainval.com/", "email": "sales@grainval.com", "telephone": "+86-175-0399-6333", "address": "Xingyang, Zhengzhou, Henan, China", "logo": "https://grainval.com/media/primary-horizontal-light.svg"}</script><script defer src="page.js?v=20261218-seo"></script><script defer src="story.js?v=20261218-seo"></script>
-<link rel="stylesheet" href="./site.css?v=20261221-contact">
-<script defer src="./site.js?v=20261221-contact"></script>
-<link rel="stylesheet" href="/consent.css">
-<script defer src="/consent.js"></script>
+<link rel="stylesheet" href="studio.css"><script defer src="page.js?v=20261218-seo"></script><script defer src="story.js?v=20261218-seo"></script>
+<link rel="stylesheet" href="./site.css?v=20261223-c1">
+<script defer src="./site.js?v=20261223-c1"></script>
+<script defer src="./analytics.js?v=20261223-c1"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://grainval.com/#organization",
+      "name": "GRAINVAL",
+      "url": "https://grainval.com/",
+      "email": "sales@grainval.com",
+      "telephone": "+86-175-0399-6333",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Xingyang, Zhengzhou",
+        "addressRegion": "Henan",
+        "addressCountry": "CN"
+      },
+      "logo": "https://grainval.com/media/primary-horizontal-light.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://grainval.com/#website",
+      "name": "GRAINVAL",
+      "url": "https://grainval.com/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://grainval.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://grainval.com/#webpage",
+      "url": "https://grainval.com/",
+      "name": "GRAINVAL | Commercial Grain Milling & Drying Machinery",
+      "isPartOf": {
+        "@id": "https://grainval.com/#website"
+      },
+      "about": {
+        "@id": "https://grainval.com/#organization"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
 </head>
 <body class="home">
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -38,8 +88,7 @@
  <symbol id="loop" viewBox="0 0 24 24"><path d="M8 5 3 10l5 5M4 10h10a5 5 0 0 1 0 10H9"/></symbol>
  <symbol id="bars" viewBox="0 0 24 24"><path d="M3 9h18M3 15h18"/></symbol>
 </svg>
-<header id="top"><a href="./" class="logo" aria-label="GRAINVAL Home"><img src="./media/primary-horizontal-light.svg" width="200" height="64" alt="GRAINVAL" decoding="async"></a><nav id="nav"><a href="./products/" class="" >Products</a><a href="./solutions/" class="" >Solutions</a><a href="./about/" class="" >About Us</a><a href="./resources/" class="" >Resources</a><a href="./contact/" class="" >Contact</a></nav><a href="./contact/" class="btn quote" >Get a quote<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a>
- <button id="menu" aria-expanded="false" aria-label="Open menu" aria-controls="nav" hidden><svg aria-hidden="true"><use href="#bars"/></svg></button></header>
+<header id="top"><a href="./" class="logo" aria-label="GRAINVAL Home"><img src="./media/primary-horizontal-light.svg" width="200" height="64" alt="GRAINVAL" decoding="async"></a><nav id="nav"><a href="./products/">Products</a><a href="./solutions/">Solutions</a><a href="./cases/">Cases</a><a href="./guides/">Guides</a><a href="./service/">Service</a><a href="./about/">About Us</a><a href="./resources/">Resources</a><span class="lang-switch" aria-label="Language"><a href="./" lang="en" hreflang="en" aria-current="true">EN</a><a href="./ru/" lang="ru" hreflang="ru">RU</a><a href="./fr/" lang="fr" hreflang="fr">FR</a></span></nav><a href="./contact/" class="btn quote">Get a quote<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><button id="menu" aria-expanded="false" aria-label="Open menu" aria-controls="nav" hidden><svg aria-hidden="true"><use href="#bars"/></svg></button></header>
 <main>
 <section id="hero" aria-label="GV-RM15T">
  <div id="story">
@@ -134,15 +183,13 @@
  <div><h2>Get a quote</h2><p id="preview-note" hidden>Your inquiry details stay in this browser when you preview them.</p></div>
  <div>
   <div id="summary" hidden></div>
-  <form autocomplete="off" hidden>
-   <label>Target capacity<input id="capacity" maxlength="80"></label>
-   <label>Project location<input id="location" maxlength="100"></label>
+  <form autocomplete="off" hidden data-clarity-mask="true">
+   <label>Target capacity<input id="capacity" maxlength="80" data-clarity-mask="true"></label>
+   <label>Project location<input id="location" maxlength="100" data-clarity-mask="true"></label>
    <button class="btn">Preview inquiry <svg><use href="#arrow"/></svg></button>
   </form>
-  <div id="preview" hidden tabindex="-1"><h3>Inquiry details</h3><p></p><button id="edit" class="btn">Edit details</button></div>
+  <div id="preview" hidden tabindex="-1" data-clarity-mask="true"><h3>Inquiry details</h3><p></p><button id="edit" class="btn">Edit details</button></div>
  <a href="./contact/" class="btn primary selected-quote" >Get a quote<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a></div></div></section></main>
-<footer class="dark"><div class="bound"><div class="signature"><a href="./" class="logo" aria-label="GRAINVAL Home"><img src="./media/primary-horizontal-dark.svg" width="200" height="64" alt="GRAINVAL" loading="lazy" decoding="async"></a><strong>Engineered for Clean Yield.</strong><p>Commercial compact grain milling, drying, and dehulling machinery for regional mills, cooperatives, and agricultural distributors.</p></div>
- <div class="columns"><div><b>Products</b><a href="./products/" class="" >All Equipment</a><a href="./products/?scenario=rice-milling" class="" >Rice Milling &amp; Paddy Drying</a><a href="./products/?scenario=maize-wheat-milling" class="" >Maize Milling, Grits &amp; Wheat Flour</a><a href="./products/?scenario=peanuts-pulses-cleaning" class="" >Peanuts, Pulses &amp; Grain Cleaning</a><a href="./products/#aux" class="" >Auxiliaries &amp; Spare Parts</a></div><div><b>Solutions</b><a href="./solutions/" class="" >Solutions Overview</a><a href="./solutions/rice-milling/" class="" >Rice Milling Line</a><a href="./solutions/maize-wheat-milling/" class="" >Maize &amp; Wheat Milling Line</a><a href="./solutions/peanuts-pulses-cleaning/" class="" >Peanuts, Pulses &amp; Cleaning Line</a></div><div><b>Company</b><a href="./about/" class="" >About Us</a><a href="./resources/" class="" >Resources &amp; Catalog</a><a href="./contact/" class="" >Get a quote</a></div><div><b>Contact</b><a href="mailto:sales@grainval.com" class="" >sales@grainval.com</a><a href="https://wa.me/8617503996333" class="" >+86 175 0399 6333 (WhatsApp)</a><address>Xingyang, Zhengzhou, Henan, China</address></div></div>
- <div class="bottom">© 2026 GRAINVAL. All rights reserved.<a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a></div></div></footer>
+<footer class="dark"><div class="bound"><div class="signature"><a href="./" class="logo" aria-label="GRAINVAL Home"><img src="./media/primary-horizontal-dark.svg" width="200" height="64" alt="GRAINVAL" loading="lazy" decoding="async"></a><strong>Engineered for Clean Yield.</strong><p>Commercial compact grain milling, drying, and dehulling machinery for regional mills, cooperatives, and agricultural distributors.</p></div><div class="columns"><div><b>Products</b><a href="./products/">All Equipment</a><a href="./products/?scenario=rice-milling">Rice Milling &amp; Paddy Drying</a><a href="./products/?scenario=maize-wheat-milling">Maize Milling, Grits &amp; Wheat Flour</a><a href="./products/?scenario=peanuts-pulses-cleaning">Peanuts, Pulses &amp; Grain Cleaning</a><a href="./demos/">2D Process Demos</a><a href="./products/#aux">Auxiliaries &amp; Spare Parts</a></div><div><b>Solutions &amp; Guides</b><a href="./solutions/">Solutions Overview</a><a href="./solutions/rice-milling/">Rice Milling Line</a><a href="./solutions/maize-wheat-milling/">Maize &amp; Wheat Milling Line</a><a href="./solutions/peanuts-pulses-cleaning/">Peanuts, Pulses &amp; Cleaning Line</a><a href="./guides/">Engineering Guides</a><a href="./cases/">Reference Cases</a></div><div><b>Company &amp; Support</b><a href="./about/">About Us</a><a href="./service/">Service &amp; Spare Parts</a><a href="./dealers/">Distributors &amp; Dealers</a><a href="./resources/">Resources &amp; Catalog</a><a href="./contact/">Get a quote</a></div><div><b>Contact</b><a href="mailto:sales@grainval.com">sales@grainval.com</a><a href="tel:+8617503996333">+86 175 0399 6333 (Phone)</a><a href="https://wa.me/8617503996333">+86 175 0399 6333 (WhatsApp)</a><address>Xingyang, Zhengzhou, Henan, China</address><div class="footer-langs"><a href="./" lang="en" aria-current="true">English</a><a href="./ru/" lang="ru">Русский</a><a href="./fr/" lang="fr">Français</a></div></div></div><div class="bottom">© 2026 GRAINVAL. All rights reserved.<a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a></div></div></footer>
 <aside id="quick-contact" class="quick-contact" aria-label="Quick contact"><a class="qc-btn qc-wa" href="https://wa.me/8617503996333" target="_blank" rel="noopener noreferrer" aria-label="Chat with GRAINVAL on WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3a8.5 8.5 0 1 1 15.7-4.5Z"/><path d="M9.2 8.7c.2-.3.5-.3.8-.1l1.1 1c.2.2.2.6 0 .9l-.6.7c.6 1 1.4 1.8 2.4 2.4l.7-.6c.3-.2.7-.2.9 0l1 1.1c.2.3.2.6-.1.8-.6.6-1.6.8-2.6.4-2.1-.8-3.9-2.6-4.7-4.7-.4-1-.2-2 .4-2.6Z"/></svg><span>WhatsApp</span></a><a class="qc-btn qc-quote" href="./contact/" aria-label="Request a quote from GRAINVAL"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4.5 5.5h15a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9.5l-4.5 3.5v-3.5h-.5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Z"/><path d="M8.5 9.8h7M8.5 13h4.5"/></svg><span>Get a quote</span></a></aside>
 </body></html>

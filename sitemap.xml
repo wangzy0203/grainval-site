@@ -1,22 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://grainval.com/</loc></url>
-  <url><loc>https://grainval.com/products/</loc></url>
-  <url><loc>https://grainval.com/products/gv-rm15t/</loc></url>
-  <url><loc>https://grainval.com/products/gv-rm30t/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://grainval.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/"/>
+  </url>
+  <url>
+    <loc>https://grainval.com/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/products/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/products/"/>
+  </url>
+  <url><loc>https://grainval.com/products/gv-clg5/</loc></url>
   <url><loc>https://grainval.com/products/gv-dr12/</loc></url>
-  <url><loc>https://grainval.com/products/gv-mg20t/</loc></url>
   <url><loc>https://grainval.com/products/gv-fm25t/</loc></url>
   <url><loc>https://grainval.com/products/gv-mg05/</loc></url>
-  <url><loc>https://grainval.com/products/gv-shp25/</loc></url>
-  <url><loc>https://grainval.com/products/gv-shc1/</loc></url>
+  <url><loc>https://grainval.com/products/gv-mg20t/</loc></url>
+  <url><loc>https://grainval.com/products/gv-rm15t/</loc></url>
+  <url><loc>https://grainval.com/products/gv-rm30t/</loc></url>
   <url><loc>https://grainval.com/products/gv-shb1/</loc></url>
-  <url><loc>https://grainval.com/products/gv-clg5/</loc></url>
+  <url><loc>https://grainval.com/products/gv-shc1/</loc></url>
+  <url><loc>https://grainval.com/products/gv-shp25/</loc></url>
   <url><loc>https://grainval.com/solutions/</loc></url>
-  <url><loc>https://grainval.com/solutions/rice-milling/</loc></url>
   <url><loc>https://grainval.com/solutions/maize-wheat-milling/</loc></url>
   <url><loc>https://grainval.com/solutions/peanuts-pulses-cleaning/</loc></url>
+  <url><loc>https://grainval.com/solutions/rice-milling/</loc></url>
   <url><loc>https://grainval.com/about/</loc></url>
+  <url><loc>https://grainval.com/cases/</loc></url>
+  <url>
+    <loc>https://grainval.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/contact/"/>
+  </url>
+  <url><loc>https://grainval.com/dealers/</loc></url>
+  <url><loc>https://grainval.com/demos/</loc></url>
   <url><loc>https://grainval.com/resources/</loc></url>
-  <url><loc>https://grainval.com/contact/</loc></url>
+  <url><loc>https://grainval.com/service/</loc></url>
+  <url><loc>https://grainval.com/guides/</loc></url>
+  <url><loc>https://grainval.com/guides/compact-rice-mill-15-30-tpd-selection/</loc></url>
+  <url><loc>https://grainval.com/guides/grain-mill-wear-parts-export-spares-checklist/</loc></url>
+  <url><loc>https://grainval.com/guides/maize-wheat-peanut-line-site-power-planning/</loc></url>
+  <url><loc>https://grainval.com/guides/paddy-batch-drying-head-rice-yield/</loc></url>
+  <url>
+    <loc>https://grainval.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/"/>
+  </url>
+  <url>
+    <loc>https://grainval.com/ru/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://grainval.com/ru/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/products/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/products/"/>
+  </url>
+  <url>
+    <loc>https://grainval.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/"/>
+  </url>
+  <url>
+    <loc>https://grainval.com/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://grainval.com/fr/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grainval.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://grainval.com/ru/products/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://grainval.com/fr/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grainval.com/products/"/>
+  </url>
 </urlset>

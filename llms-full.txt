@@ -1,0 +1,172 @@
+# GRAINVAL — Complete Technical & Commercial Reference (`llms-full.txt`)
+
+## 1. Brand Identity & Factual Boundaries
+- Brand Name: GRAINVAL (domain: https://grainval.com/, slogan: "Engineered for Clean Yield.")
+- Contact: sales@grainval.com | WhatsApp: +86 175 0399 6333
+- Manufacturing Base Location: Xingyang, Zhengzhou, Henan, China
+- Shared Manufacturing Base Scale: Established in 1973 (base founding year, not the founding year of the standalone GRAINVAL brand), 3 campuses covering 100,000 m² total land area (150 mu), 400+ employees.
+- Testing Boundary: Every machine completes a standard no-load running check (rotation direction, operating current, bearing temperature rise, noise, emergency stops, safety guards). Loaded grain trials are arranged by model and contract agreement.
+- Certification Boundary: The shared manufacturing base holds ISO 9001, ISO 14001, and ISO 45001 management-system certificates (valid through May 2027) scoped strictly to the production and sale of ball mills and crushers—NOT product certifications for grain processing machinery. GRAINVAL does not claim CE or BV product certification.
+- Specification Boundary: All throughput, power, and drying metrics listed across grainval.com are reference engineering parameters; exact dimensions, weights, electrical specifications, and 20GP/40HQ container loading plans are confirmed in the official quotation.
+
+## 2. Warranty, Commissioning & Spare Parts Policy
+- Core Non-Wear Warranty: 12 months free replacement on core non-wear assemblies (main frame, housing, shaft, gearbox) against manufacturing or material defects, counted from delivery or bill of lading per contract (normal wear parts excluded and itemized in contract).
+- First Wear-Parts Kit: Complimentary initial set of model-matched original wear parts included with every main unit.
+- Technical Response: Routine troubleshooting support within 24–48 hours via WhatsApp, email, or remote video guidance.
+- Lifetime Spares: Direct factory-cost supply of stocked screens, rubber husking rolls, emery/iron whitening rolls, shelling bars, impact wear rings, bearings, and belts by air courier or sea container (`GV-AUX-08`).
+
+## 3. Ten Flagship Commercial Models
+### GV-RM15T — 15 TPD Combined Compact Rice Mill Plant
+- URL: https://grainval.com/products/gv-rm15t/
+- 2D Demo: https://grainval.com/demos/#gv-rm15t (67s, schematic process illustration)
+- Scenario: Rice Milling & Paddy Drying
+- Crop: Paddy (indica, japonica, parboiled)
+- Input -> Output: Paddy -> White rice
+- Reference Capacity: 600–800 kg/h (approx. 15 TPD / 24h)
+- Reference Power / Heat Source: Approx. 22–26 kW (380V three-phase; diesel adaptation optional on select builds)
+- Key Stages: Pre-Cleaning & Destoning -> Differential Rubber-Roll Husking -> Gravity Paddy Return -> Jet-Air Cool Whitening
+- Process Summary: Watch one grain of raw paddy enter the GV-RM15T, a compact combined rice mill that links cleaning, husking, separation, and whitening inside one frame. First, pre-cleaning screens sift out straw and dust while the gravity destoner separates dense field stones before they can damage the downstream husking rolls. Next, differential elastic rubber rolls gently shear open the outer shell to protect the kernel, while controlled airflow draws coarse rice husk into its own outlet. The gravity separator then sorts brown rice from unhusked paddy by density and friction, automatically returning rough grains to the husker for consistent brown-rice feed. Inside the jet-air whitener, controlled friction removes the inner bran layer while pressurized air cools the chamber and carries fine rice bran out separately. Milled white rice exits the discharge chute, while coarse husk and fine bran leave through separate outlets—GRAINVAL GV-RM15T, engineered for clean yield.
+
+### GV-RM30T — 20–30 TPD Compact Auto Rice Milling Line
+- URL: https://grainval.com/products/gv-rm30t/
+- 2D Demo: https://grainval.com/demos/#gv-rm30t (71s, schematic process illustration)
+- Scenario: Rice Milling & Paddy Drying
+- Crop: Paddy (indica, japonica, parboiled)
+- Input -> Output: Paddy -> Graded white rice
+- Reference Capacity: 1.0–1.5 t/h (20–30 TPD / 24h)
+- Reference Power / Heat Source: Approx. 38–55 kW (380V three-phase control cabinet)
+- Key Stages: Cleaning & Husking Loop -> First-Pass Cooling Whitening -> Second-Pass Surface Finish -> Multi-Layer Head-Rice Grading
+- Process Summary: Built for commercial mills needing a cleaner finish and graded rice, the GV-RM30T unites cleaning, husking, double-pass whitening, and grading on one compact steel frame. First, pre-cleaning screens and a destoner remove straw and field stones; differential rubber rolls then strip coarse husk while the gravity separator recycles unhusked paddy. Uniform brown rice enters the first whitening pass, where controlled milling removes initial bran layers under cooling air to help limit heat and kernel breakage. A second whitening pass then completes surface milling across a dedicated chamber, giving a cleaner white finish while airflow discharges fine rice bran separately from husk. Next, the integrated white-rice grader classifies milled grain across multi-layer screens, separating whole head rice from large and small broken kernels into dedicated discharge chutes. Reserved discharge interfaces let mills add optional mist polishing or mini color sorting later—GRAINVAL GV-RM30T, engineered for clean yield.
+
+### GV-DR12 — Standard Low-Temp Batch Recirculating Grain Dryer (10–15 Ton)
+- URL: https://grainval.com/products/gv-dr12/
+- 2D Demo: https://grainval.com/demos/#gv-dr12 (69s, schematic process illustration)
+- Scenario: Rice Milling & Paddy Drying
+- Crop: Paddy, maize, wheat, rapeseed, pulses
+- Input -> Output: Paddy -> Dried grain
+- Reference Capacity: 10–15 ton/batch
+- Reference Power / Heat Source: 9–15 kW (380V three-phase); optional biomass husk furnace, diesel, gas, or heat pump
+- Key Stages: Bucket-Elevator Loading -> Alternating Mixed-Flow Ducts -> Upper Tempering Equalization -> Metered Moisture Unloading
+- Process Summary: Freshly harvested paddy and grain crack easily under harsh heat. The GV-DR12 uses low-temperature mixed-flow recirculation to help preserve intact kernels through wet harvest seasons. Follow the solid grain loop first: wet grain enters the bottom hopper, climbs the side bucket elevator, and loads the upper tower for steady batch circulation. Now trace the separate airflow path: warm air from an optional husk furnace, burner, or heat pump moves through alternating mixed-flow ducts, venting moisture via the exhaust fan. After brief heating, grain cycles back into the upper tempering zone, where slow descent lets internal moisture migrate outward evenly to reduce stress cracking before milling. Bottom metering wheels pace every pass while an inline sensor checks moisture. Once target dryness is reached, the discharge gate switches to unload dry grain. Built for paddy, maize, wheat, rapeseed, and pulses with separated grain and air paths—GRAINVAL GV-DR12, engineered for clean yield.
+
+### GV-MG20T — 15–30 TPD Compact Auto Maize Milling Plant
+- URL: https://grainval.com/products/gv-mg20t/
+- 2D Demo: https://grainval.com/demos/#gv-mg20t (76s, schematic process illustration)
+- Scenario: Maize Milling, Grits & Wheat Flour
+- Crop: Maize
+- Input -> Output: Maize -> Fine white maize flour & grits
+- Reference Capacity: 700–1,300 kg/h (15–30 TPD / 24h)
+- Reference Power / Heat Source: Approx. 45–85 kW (380V three-phase)
+- Key Stages: Enclosed Cleaning & Destoning -> Dry Peeling & Degermination -> Negative-Pressure Bran Suction -> Multi-Stage Milling & Sifting
+- Process Summary: Whole maize holds tough outer bran, a dark hilum, and an oil-rich germ. The GV-MG20T is an automated milling plant built to deliver clean white maize flour. Enclosed bucket elevators and air ducts connect cleaning, destoning, dry degermination, multi-stage milling, and sifting inside one compact steel-frame line for steady continuous operation. First, pre-cleaning screens and a gravity destoner remove cob debris and field stones; dry peeling then strips outer bran, dark hilum, and germ without water soaking. Negative-pressure aspiration pulls loose bran, hilum, and germ into a separate maize-bran outlet, sending clean white endosperm forward so finished flour stays bright and mild. Clean endosperm moves through multi-stage milling and sifting screens; fine white flour and uniform grits exit their graded spouts while coarse oversize loops back for re-grinding. Dust cyclones collect airborne fines while graded flour, grits, and maize bran leave separate outlets—GRAINVAL GV-MG20T, engineered for clean yield.
+
+### GV-FM25T — 20–30 TPD Steel-Frame Compact Flour Mill Plant
+- URL: https://grainval.com/products/gv-fm25t/
+- 2D Demo: https://grainval.com/demos/#gv-fm25t (71s, schematic process illustration)
+- Scenario: Maize Milling, Grits & Wheat Flour
+- Crop: Wheat
+- Input -> Output: Wheat -> Wheat flour
+- Reference Capacity: 800–1,300 kg/h (20–30 TPD / 24h)
+- Reference Power / Heat Source: Approx. 55–85 kW (380V three-phase)
+- Key Stages: Cleaning & Controlled Dampening -> Lower-Deck Roller Mills -> Pneumatic Lift & Cooling -> Upper-Deck Plansifter Extraction
+- Process Summary: Clean wheat flour requires gradual bran-from-endosperm separation. The GV-FM25T fits a complete two-deck steel-frame flour mill inside one workshop, replacing a multi-story concrete mill building. First, pre-cleaning screens and a destoner remove dust and stones from raw wheat; controlled dampening then toughens the outer bran while keeping inner endosperm crisp for rolling. On the lower deck, differential roller mills grind kernels step by step across corrugated and smooth rolls, peeling open the bran coat without pulverizing it into flour. Negative-pressure pneumatic pipes then lift milled stock vertically to the upper deck, cooling the stream on its way into cyclones above a multi-layer plansifter. Inside the plansifter, fine white flour sifts down while coarse middlings return to the next roller pass, keeping broad flaky wheat bran on its own track. Refined white flour and clean wheat bran exit separate lower spouts on one compact steel deck—GRAINVAL GV-FM25T, engineered for clean yield.
+
+### GV-MG05 — Commercial Dry Maize Dehuller & Grits Machine
+- URL: https://grainval.com/products/gv-mg05/
+- 2D Demo: https://grainval.com/demos/#gv-mg05 (67s, schematic process illustration)
+- Scenario: Maize Milling, Grits & Wheat Flour
+- Crop: Maize
+- Input -> Output: Maize -> Coarse grits, fine grits & flour
+- Reference Capacity: 450–700 kg/h
+- Reference Power / Heat Source: 11–15 kW three-phase electric or 18–24 HP diesel engine
+- Key Stages: Dry Intake (Electric or Diesel) -> Iron-Roller Bran Peeling -> Bran & Germ Suction -> Three-Grade Rotary Sifting
+- Process Summary: Commercial workshops often need clean maize grits without investing in a full multi-stage plant. The standalone GV-MG05 combines dry peeling and grits grading on one frame. Cleaned dry maize drops straight into the intake hopper with no water soaking required, keeping workshop setup simple with electric or optional diesel drive. Inside the first chamber, a rotating iron roller and perforated screen rub away tough outer skin and dark hilum, regulated by an adjustable pressure gate. A negative-pressure suction duct immediately pulls loose maize skin and oily germ into a separate bran outlet, leaving bright peeled kernels ready for sizing. Clean kernels then enter the crushing chamber, where a sizing handwheel sets particle cut before a three-section rotary screen separates coarse grits, fine grits, and flour. Three dedicated outlets deliver coarse grits, fine grits, and maize flour separately from bran—GRAINVAL GV-MG05, engineered for clean yield.
+
+### GV-SHP25 — Commercial Peanut Cleaning & Shelling Unit
+- URL: https://grainval.com/products/gv-shp25/
+- 2D Demo: https://grainval.com/demos/#gv-shp25 (70s, schematic process illustration)
+- Scenario: Peanuts, Pulses & Specialty Grain
+- Crop: Peanuts
+- Input -> Output: Peanuts -> Peanut kernels
+- Reference Capacity: 1.0–3.5 t/h
+- Reference Power / Heat Source: 7.5–15 kW three-phase electric or 15–24 HP diesel engine
+- Key Stages: Pod Pre-Cleaning & Destoning -> Primary Ribbed-Bar Shelling -> Clearing Fan & Vibrating Sort -> Secondary Tight-Gap Return
+- Process Summary: Raw peanuts often arrive mixed with dirt clods, vines, and stones. The GV-SHP25 combines pre-cleaning, destoning, and two-stage shelling in one compact commercial unit. First, pre-cleaning screens and a destoner remove stones, dirt clods, and vines before an elevator lifts clean peanut pods up into the primary shelling chamber. Inside the primary ribbed-bar drum, gentle rolling friction opens medium and large pods, helping protect the red kernel skin and reduce broken or split kernels. A clearing fan then blows empty peanut shells out through a side outlet, while a vibrating separator sorts clean whole kernels from small unshelled pods. A dedicated return channel guides those small unshelled pods into a secondary drum set to a tighter shelling gap, opening them cleanly before a final sorting pass. Clean whole kernels and empty shells exit separate outlets, with three-phase electric or diesel drive options available—GRAINVAL GV-SHP25, engineered for clean yield.
+
+### GV-SHC1 — Compact Sunflower & Pumpkin Seed Dehulling Unit
+- URL: https://grainval.com/products/gv-shc1/
+- 2D Demo: https://grainval.com/demos/#gv-shc1 (66s, schematic process illustration)
+- Scenario: Peanuts, Pulses & Specialty Grain
+- Crop: Sunflower & pumpkin seeds
+- Input -> Output: Sunflower / Pumpkin Seeds -> Dehulled kernels
+- Reference Capacity: 300–1,000 kg/h
+- Reference Power / Heat Source: 7.5–18.5 kW three-phase electric
+- Key Stages: Inclined Screw Feeding -> Centrifugal Impact Ring -> Negative-Pressure Hull Suction -> Unshelled-Seed Return Loop
+- Process Summary: Sunflower and pumpkin seeds hold brittle kernels inside tough shells. The GV-SHC1 links impact dehulling, hull suction, and unshelled-seed return in one compact unit. First, an inclined screw conveyor feeds pre-cleaned seeds steadily from the floor hopper up to the centrifugal impact dehuller mounted at the top. Inside the dehuller, a spinning rotor throws seeds against a wear ring with controlled impact, cracking tough shells open while helping protect whole kernels. Next, a negative-pressure suction duct pulls loose empty hulls and light chaff out through a separate hull outlet, keeping the lower screening decks clear. The multi-deck vibrating separator guides smooth dehulled kernels to the finished outlet, while a return pipe routes only unshelled whole seeds to the screw feeder. With empty hulls drawn off by suction and only unshelled seeds returning for another pass, clean kernels exit steadily—GRAINVAL GV-SHC1, engineered for clean yield.
+
+### GV-SHB1 — Dry Pulse & Lentil Peeling Machine
+- URL: https://grainval.com/products/gv-shb1/
+- 2D Demo: https://grainval.com/demos/#gv-shb1 (71s, schematic process illustration)
+- Scenario: Peanuts, Pulses & Specialty Grain
+- Crop: Lentils, peas, soybeans & mung beans
+- Input -> Output: Pulses / Lentils -> Peeled pulses & dal
+- Reference Capacity: 300–800 kg/h
+- Reference Power / Heat Source: 7.5–15 kW three-phase electric
+- Key Stages: Dual-Channel Dry Intake -> Horizontal Emery Rollers -> Overhead Hull Suction -> Clean Peeled Pulse Chute
+- Process Summary: Soybeans, lentils, peas, and mung beans carry tough outer seed coats. The GV-SHB1 peels dry pulses without water soaking or a separate drying step. A top dual-channel feed hopper meters cleaned dry pulses evenly into the horizontal peeling chamber. This compact three-phase electric unit fits standalone workshops or multi-crop lines. Inside the chamber, rotating emery rollers apply controlled dry abrasion across the pulses, cutting and loosening outer seed coats while helping limit kernel breakage. An overhead negative-pressure suction duct draws loosened hulls upward continuously during peeling, helping reduce hull remixing with the peeled pulses inside the chamber. Separated dry hulls discharge through the air-collection outlet, while clean peeled pulses flow smoothly down the front chute, ready for food or dal processing. Dry emery peeling with continuous hull suction delivers cleaner peeled pulses without water soaking or separate drying—GRAINVAL GV-SHB1, engineered for clean yield.
+
+### GV-CLG5 — Gravity Seed & Grain Separator
+- URL: https://grainval.com/products/gv-clg5/
+- 2D Demo: https://grainval.com/demos/#gv-clg5 (70s, schematic process illustration)
+- Scenario: Peanuts, Pulses & Specialty Grain
+- Crop: Seeds, pulses, grain & specialty crops
+- Input -> Output: Other / Multiple -> Density-graded grain & seeds
+- Reference Capacity: 3.0–10.0 t/h
+- Reference Power / Heat Source: 7.5–15 kW three-phase electric (with dust cyclone)
+- Key Stages: Multi-Zone Bottom Fans -> Density Bed Fluidization -> Uphill Heavy / Downhill Reject -> Middle Re-Sort & Dust Cyclone
+- Process Summary: Standard screens cannot separate shriveled, hollow, or lighter damaged kernels that match healthy grain in size. The GV-CLG5 grades same-size seeds and grains by density. First, the feed intake spreads pre-cleaned seeds, pulses, or cereals across an inclined oscillating deck, while multi-zone bottom fans push adjustable upward airflow through the bed. That upward airflow fluidizes the grain bed by density, letting heavier plump kernels settle onto the deck surface while lighter hollow or shriveled kernels float upward. Deck vibration walks heavier full kernels uphill to the high discharge end, while floating lighter kernels drift downhill across the slope to the low reject chute. Between them, a middle outlet sends mixed intermediate kernels back for re-sorting, while a separate integrated dust cyclone captures fine airborne dust. Multi-zone density separation sorts heavier full grain from lighter same-size kernels across seeds, pulses, and cereals—GRAINVAL GV-CLG5, engineered for clean yield.
+
+## 4. Additional Commercial Models (Full Lineup)
+- `GV-DR03`: Compact Portable Grain Dryer (2–3 ton/batch; 0.8–1.2%/h ref.; 2.2–4 kW; biomass/diesel/electric)
+- `GV-DR06`: Low-Temp Batch Recirculating Grain Dryer (5–6 ton/batch; 5.5–7.5 kW 380V; biomass/diesel)
+- `GV-DR30M`: 20–30 Ton Mobile Tractor PTO / Electric Grain Dryer (20–30 ton/batch; PTO or 18–30 kW; diesel/LPG/gas)
+- `GV-RMH6`: Rubber Roll Paddy Husker (0.8–2.5 t/h; 4–7.5 kW electric, diesel optional)
+- `GV-RMW15`: Jet-Air Emery / Iron Roll Rice Whitener (0.8–1.8 t/h; 11–18.5 kW 3-phase)
+- `GV-RMSB10`: Commercial Jet-Air Rice Mill (0.6–2.5 t/h; 7.5–22 kW electric or 15–32 HP diesel)
+- `GV-TH100`: Commercial Multi-Crop Thresher with Double Blower (1.5–3.0 t/h rice/wheat; 4–6 t/h maize)
+- `GV-TH120B`: Low-Breakage Soybean, Sorghum & Millet Thresher (0.8–2.5 t/h)
+- `GV-TH150P`: Tractor PTO Heavy-Duty Paddy & Wheat Thresher (3.0–5.0 t/h; 30–60 HP PTO)
+- `GV-MG10T`: 5–10 TPD Compact Maize Flour & Grits Milling Unit (300–500 kg/h; approx. 22–35 kW)
+- `GV-MG10`: Standalone Dry Maize Dehuller & Degerminator (500–1,000 kg/h; 7.5–15 kW)
+- `GV-FM10T`: 10–15 TPD Compact Wheat Flour Milling Unit (400–650 kg/h; approx. 25–42 kW)
+- `GV-FMS30`: Single-Roller Wheat & Grain Flour Mill (200–500 kg/h; 5.5–15 kW)
+- `GV-MT50B`: Corn Husker & Thresher Combined Machine (3.0–5.0 t/h)
+- `GV-MT80P`: Heavy-Duty PTO / Electric Corn Sheller (6.0–12.0 t/h)
+- `GV-SHM1`: Specialty Grain Huller & Dehuller (250–800 kg/h; 5.5–15 kW)
+- `GV-CLS1`: Gravity Grain Destoner (1.0–4.0 t/h; 1.5–3.7 kW 3-phase)
+- `GV-CLW3`: Mobile Air-Screen Grain Cleaner (2.0–5.0 t/h; 2.2–5.5 kW)
+- `GV-CLM2`: Mini 1–2 Chute Grain & Rice Color Sorter (0.3–1.5 t/h; 1.2–2.2 kW + air compressor)
+
+## 5. Compact & Mixed-Container Distributor Models
+- Rice & Paddy: `GV-RM80` (500–1,000 kg/h), `GV-RM70C` (2-in-1 mill/crusher), `GV-RM40` (150–250 kg/h), `GV-TH40` (0.4–0.8 t/h), `GV-TH70M` (multi-crop thresher)
+- Maize & Wheat: `GV-MG01` (300–400 kg/h maize grits), `GV-FMST` (30–120 kg/h sandstone flour mill), `GV-FMP1` (300–800 kg/h hammer mill), `GV-FM37` (400–1,000 kg/h disk grinder w/ cyclone), `GV-FM23` (150–300 kg/h disk mill), `GV-MT08`, `GV-MT15`, `GV-MT30`
+- Peanuts: `GV-SHP5` (300–600 kg/h small peanut sheller)
+
+## 6. Universal Auxiliaries & Spare Parts
+- `GV-AUX-01`: Low-Breakage Bucket Elevator
+- `GV-AUX-02`: Mobile Grain Auger / Screw Conveyor
+- `GV-AUX-03`: Permanent Magnetic Iron Remover
+- `GV-AUX-04`: Cyclone Dust Collector & Pulse Bag Filter
+- `GV-AUX-05`: Auto Grain Weighing & Bagging Scale + Sewing Machine (5–50 kg sacks)
+- `GV-AUX-06`: Portable Grain Moisture Meter
+- `GV-AUX-07`: Silent Diesel Generator Set (15–100 kVA, optional)
+- `GV-AUX-08`: 1–2 Year Essential Spare Parts Kit
+
+## 7. Engineering Guides & Key Pages
+- https://grainval.com/guides/paddy-batch-drying-head-rice-yield/ — Low-temperature batch recirculation drying, upper tempering zone equalization, biomass rice-husk furnace selection, and fissure troubleshooting.
+- https://grainval.com/guides/compact-rice-mill-15-30-tpd-selection/ — Single-pass GV-RM15T vs. double-pass GV-RM30T selection, destoning, rubber-roll husking, and breakage troubleshooting.
+- https://grainval.com/guides/maize-wheat-peanut-line-site-power-planning/ — Dry maize degermination vs. conditioned wheat rolling, two-deck steel-frame workshop clearance, 50Hz/60Hz & generator sizing, and dust control.
+- https://grainval.com/guides/grain-mill-wear-parts-export-spares-checklist/ — Wear-parts inspection intervals and GV-AUX-08 export spare parts kit planning.
+- https://grainval.com/service/ | https://grainval.com/cases/ | https://grainval.com/dealers/ | https://grainval.com/demos/ | https://grainval.com/resources/ | https://grainval.com/about/ | https://grainval.com/contact/
+- Russian portal: https://grainval.com/ru/ | https://grainval.com/ru/products/ | https://grainval.com/ru/contact/
+- French portal: https://grainval.com/fr/ | https://grainval.com/fr/products/ | https://grainval.com/fr/contact/

@@ -6,15 +6,17 @@
  }
  if(!one('#story')){
   const menu=one('#menu'),nav=one('#nav');
-  menu.hidden=false;
-  const toggle=open=>{
-   menu.setAttribute('aria-expanded',open);
-   menu.setAttribute('aria-label',open?'Close menu':'Open menu');
-   nav.classList.toggle('open',open)
-  };
-  menu.onclick=()=>toggle(!nav.classList.contains('open'));
-  document.addEventListener('click',event=>{if(!menu.contains(event.target))toggle(false)});
-  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+  if(menu&&nav){
+   menu.hidden=false;
+   const toggle=open=>{
+    menu.setAttribute('aria-expanded',open);
+    menu.setAttribute('aria-label',open?(menu.dataset.closeLabel||'Close menu'):(menu.dataset.openLabel||'Open menu'));
+    nav.classList.toggle('open',open)
+   };
+   menu.onclick=()=>toggle(!nav.classList.contains('open'));
+   document.addEventListener('click',event=>{if(!menu.contains(event.target))toggle(false)});
+   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+  }
  }
  const qcQuote=one('.qc-quote[href="#inquiry"]');
  if(qcQuote)qcQuote.addEventListener('click',event=>{
@@ -70,36 +72,130 @@
  const crop=q('#crop'),raw=value('crop'),out=value('output');
  q('#selection').value=['model','solution','topic'].map(value).filter(Boolean).join(' · ');
  if(raw){
-  const match=Array.from(crop.options).find(o=>o.value&&o.value.toLowerCase()===raw.toLowerCase());
-  const known=/^pulses|lentil/i.test(raw)?'Pulses / Lentils':/sunflower|pumpkin/i.test(raw)?'Sunflower / Pumpkin Seeds':'Other / Multiple';
-  crop.value=match?.value||known;
-  if(!match&&known==='Other / Multiple')q('#notes').value='Raw crop · '+raw;
+  const match=Array.from(crop.options).find(o=>(o.value&&o.value.toLowerCase()===raw.toLowerCase())||(o.dataset.crop&&o.dataset.crop.toLowerCase()===raw.toLowerCase()));
+  const fallbackKey=/^pulses|lentil/i.test(raw)?'Pulses / Lentils':/sunflower|pumpkin/i.test(raw)?'Sunflower / Pumpkin Seeds':'Other / Multiple';
+  const fallbackOpt=Array.from(crop.options).find(o=>o.value===fallbackKey||o.dataset.crop===fallbackKey);
+  crop.value=match?.value||fallbackOpt?.value||'';
+  if(!match&&fallbackKey==='Other / Multiple')q('#notes').value='Raw crop · '+raw;
  }
  if(out)q('#notes').value=[q('#notes').value,'Input & Output · '+out].filter(Boolean).join('\n');
- const preview=q('#prepared'),text=q('pre'),copy=q('#copy');
+
+ const preview=q('#prepared'),text=q('#prepared pre'),copy=q('#copy');
+ const invalid=q('#invalid'),statusBox=q('#inquiry-status'),heading=q('#prepared h2');
+ const submitBtn=form.querySelector('button[type="submit"], button:not([type])');
+ const defaultBtnHTML=submitBtn?submitBtn.innerHTML:'';
+ const lang=(document.documentElement.lang||'en').toLowerCase();
+
  function show(ready){
   form.hidden=ready;preview.hidden=!ready;
   (ready?preview:q('#selection')).focus({preventScroll:true});
   form.parentElement.scrollIntoView({block:'start'});
  }
- form.onsubmit=event=>{
+
+ function buildFallbackLinks(rows,summary){
+  text.textContent=summary;
+  const subject=[form.dataset.subjectPrefix||'GRAINVAL · Inquiry',q('#selection').value.trim()].filter(Boolean).join(' · ');
+  q('#email').href='mailto:sales@grainval.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(rows.join('\r\n'));
+  q('#whatsapp').href='https://wa.me/8617503996333?text='+encodeURIComponent(summary);
+  copy.textContent=copy.dataset.copy||'Copy summary';
+ }
+
+ function showFallback(rows,summary,reasonText){
+  buildFallbackLinks(rows,summary);
+  if(heading)heading.textContent=preview.dataset.fallbackHeading||heading.textContent;
+  if(statusBox){
+   statusBox.className='inquiry-status is-fallback';
+   statusBox.textContent=reasonText||preview.dataset.fallbackMsg||'Direct submission is unavailable right now. Use Email, WhatsApp, or Copy summary below.';
+   statusBox.hidden=false;
+  }
+  show(true);
+ }
+
+ form.onsubmit=async event=>{
   event.preventDefault();
-  const valid=q('#name').value.trim()||q('#reply').value.trim();
-  q('#invalid').hidden=!!valid;
-  if(!valid){q('#name').focus();return}
-  const rows=all('#inquiry label').map(label=>{
-   const v=label.querySelector('input,select,textarea').value.trim();
+  const replyVal=(q('#reply')?.value||'').trim();
+  if(replyVal.length<3){
+   invalid.textContent=invalid.dataset.defaultMsg||invalid.textContent;
+   invalid.hidden=false;
+   q('#reply').focus();
+   return;
+  }
+  invalid.hidden=true;
+  const rows=all('#inquiry label:not(.hp-field)').map(label=>{
+   const ctrl=label.querySelector('input,select,textarea');
+   const v=ctrl?ctrl.value.trim():'';
    return v?label.firstChild.textContent+' · '+v:'';
   }).filter(Boolean);
-  text.textContent=rows.join('\n');
-  const subject=['GRAINVAL','Inquiry',q('#selection').value.trim()].filter(Boolean).join(' · ');
-  q('#email').href='mailto:sales@grainval.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(rows.join('\r\n'));
-  q('#whatsapp').href='https://wa.me/8617503996333?text='+encodeURIComponent(text.textContent);
-  copy.textContent='Copy summary';
-  show(true)
+  const summary=rows.join('\n');
+
+  if(location.protocol!=='http:'&&location.protocol!=='https:'){
+   showFallback(rows,summary);
+   return;
+  }
+
+  const payload={
+   lang,
+   page_url:location.origin+location.pathname,
+   selection:(q('#selection')?.value||'').trim(),
+   crop:(q('#crop')?.value||'').trim(),
+   capacity:(q('#capacity')?.value||'').trim(),
+   power:(q('#power')?.value||'').trim(),
+   destination:(q('#destination')?.value||'').trim(),
+   name:(q('#name')?.value||'').trim(),
+   reply:replyVal,
+   notes:(q('#notes')?.value||'').trim(),
+   website_hp:(q('#website_hp')?.value||'').trim()
+  };
+
+  if(submitBtn){
+   submitBtn.disabled=true;
+   submitBtn.textContent=form.dataset.sendingLabel||'Sending inquiry...';
+  }
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),12000);
+  try{
+   const resp=await fetch('/api/inquiry.php',{
+    method:'POST',
+    headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify(payload),
+    signal:ctrl.signal
+   });
+   let data=null;
+   try{data=await resp.json();}catch{}
+   if(resp.ok&&data&&data.ok){
+    buildFallbackLinks(rows,summary);
+    if(heading)heading.textContent=preview.dataset.successHeading||'Inquiry received';
+    if(statusBox){
+     const tpl=preview.dataset.successMsg||'Your inquiry has been recorded under reference {id}.';
+     statusBox.className='inquiry-status is-success';
+     statusBox.textContent=data.id?tpl.replace('{id}',data.id):(data.message||tpl);
+     statusBox.hidden=false;
+    }
+    if(typeof window.gvTrack==='function'){
+     window.gvTrack('form_submit',{form_id:'inquiry',crop_selected:payload.crop||'unspecified'});
+     window.gvTrack('generate_lead',{form_id:'inquiry',crop_selected:payload.crop||'unspecified'});
+    }
+    show(true);
+   }else if(resp.status===422||resp.status===429){
+    invalid.textContent=(data&&data.message)||(resp.status===429?(form.dataset.rateLimitMsg||'Too many submissions. Please wait 15 minutes.'):invalid.dataset.defaultMsg);
+    invalid.hidden=false;
+    q('#reply').focus();
+   }else{
+    showFallback(rows,summary);
+   }
+  }catch{
+   showFallback(rows,summary);
+  }finally{
+   clearTimeout(timer);
+   if(submitBtn){
+    submitBtn.disabled=false;
+    submitBtn.innerHTML=defaultBtnHTML;
+   }
+  }
  };
- form.oninput=()=>{q('#invalid').hidden=true};
- q('#modify').onclick=()=>show(false);
+
+ form.oninput=()=>{invalid.hidden=true};
+ q('#modify').onclick=()=>{if(statusBox)statusBox.hidden=true;show(false)};
  copy.setAttribute('aria-live','polite');
  copy.onclick=async()=>{
   try{await navigator.clipboard.writeText(text.textContent)}
@@ -109,6 +205,6 @@
    if(!document.execCommand('copy'))return;
    sel.removeAllRanges()
   }
-  copy.textContent='Copied'
+  copy.textContent=copy.dataset.copied||'Copied'
  };
 })();

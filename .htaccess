@@ -2,9 +2,24 @@ DirectoryIndex index.html
 AddDefaultCharset UTF-8
 AddType image/webp .webp
 AddType image/svg+xml .svg
+AddType video/mp4 .mp4
+AddType text/vtt .vtt
+AddType application/pdf .pdf
+AddType text/plain .txt
 ErrorDocument 404 /404.html
+<FilesMatch "(^\.|\.(log|jsonl)$)">
+ <IfModule mod_authz_core.c>
+  Require all denied
+ </IfModule>
+ <IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+ </IfModule>
+</FilesMatch>
 <IfModule mod_rewrite.c>
  RewriteEngine On
+ RewriteRule ^_private(?:/|$) - [F,L]
+
  RewriteCond %{HTTP_HOST} ^www\.grainval\.com(?::[0-9]+)?$ [NC]
  RewriteRule ^ https://grainval.com%{REQUEST_URI} [R=301,L]
 
@@ -25,7 +40,7 @@ ErrorDocument 404 /404.html
  Header always set X-Content-Type-Options "nosniff"
  Header always set X-Frame-Options "SAMEORIGIN"
  Header always set Referrer-Policy "strict-origin-when-cross-origin"
- <FilesMatch "\.(css|js|webp|svg)$">
+ <FilesMatch "\.(css|js|webp|svg|mp4|vtt|pdf)$">
   Header set Cache-Control "public, max-age=604800"
  </FilesMatch>
  <FilesMatch "\.html$">
