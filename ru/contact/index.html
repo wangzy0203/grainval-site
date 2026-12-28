@@ -27,8 +27,8 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../media/type.css">
 <link rel="stylesheet" href="../../base.css">
-<link rel="stylesheet" href="../../site.css?v=20261223-c1">
-<script defer src="../../site.js?v=20261223-c1"></script>
+<link rel="stylesheet" href="../../site.css?v=20261228-f4">
+<script defer src="../../site.js?v=20261228-f4"></script>
 <script defer src="../../analytics.js?v=20261223-c1"></script>
 <script type="application/ld+json">
 {
@@ -85,29 +85,31 @@
 </svg>
 <header id="top"><a href="../../ru/" class="logo" aria-label="GRAINVAL Главная"><img src="../../media/primary-horizontal-light.svg" width="200" height="64" alt="GRAINVAL" decoding="async"></a><nav id="nav"><a href="../../ru/products/">Оборудование</a><a href="../../ru/contact/" aria-current="page">Контакты и расчёт</a><a href="../../demos/">2D-анимации (EN)</a><a href="../../guides/">Руководства (EN)</a><span class="lang-switch" aria-label="Язык"><a href="../../contact/" lang="en" hreflang="en">EN</a><a href="../../ru/contact/" lang="ru" hreflang="ru" aria-current="true">RU</a><a href="../../fr/contact/" lang="fr" hreflang="fr">FR</a></span></nav><a href="#inquiry" class="btn quote">Запросить расчёт<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><button id="menu" aria-expanded="false" aria-label="Открыть меню" data-open-label="Открыть меню" data-close-label="Закрыть меню" aria-controls="nav"><svg aria-hidden="true"><use href="#bars"/></svg></button></header>
 <main>
-<section class="band white"><div class="bound">
+<section class="band white contact-page"><div class="bound">
 <div class="crumb" aria-label="Навигация"><a href="../">Главная (RU)</a> / Контакты и расчёт</div>
-<small class="mark">Запрос КП</small>
 <h1>Получить коммерческое предложение</h1>
-<p>Укажите культуру, требуемую производительность, параметры электросети и город или порт доставки. Отправьте заявку напрямую отделу продаж или используйте почту и WhatsApp.</p>
 <div class="inquiry"><div>
-<form id="inquiry" action="/api/inquiry.php" method="post" data-clarity-mask="true" data-subject-prefix="GRAINVAL · Запрос КП (RU)" data-sending-label="Отправка заявки..." data-rate-limit-msg="Слишком много отправок с этого подключения. Подождите 15 минут или напишите напрямую на sales@grainval.com.">
-<label class="hp-field" aria-hidden="true">Website<input id="website_hp" name="website_hp" type="text" tabindex="-1" autocomplete="off" data-clarity-mask="true"></label>
-<label class="wide">Выбранная модель или линия<input id="selection" name="selection" data-clarity-mask="true" placeholder="например, GV-FM25T, GV-SHC1 или линия сушки" maxlength="220"><span aria-hidden="true" class="example">например, GV-FM25T, GV-SHC1 или линия сушки</span></label>
-<label>Исходная культура<select id="crop" name="crop" data-clarity-mask="true"><option value="">Выберите культуру</option><option data-crop="Wheat">Пшеница</option><option data-crop="Maize">Кукуруза</option><option data-crop="Sunflower / Pumpkin Seeds">Семена подсолнечника / тыквы</option><option data-crop="Pulses / Lentils">Бобовые / чечевица</option><option data-crop="Paddy">Рис-сырец (падди)</option><option data-crop="Peanuts">Арахис</option><option data-crop="Other / Multiple">Другая / несколько культур</option></select></label>
-<label>Требуемая производительность<input id="capacity" name="capacity" data-clarity-mask="true" placeholder="например, 1 т/ч, 20 т/сут или 12 т/партия" maxlength="220"><span aria-hidden="true" class="example">например, 1 т/ч, 20 т/сут или 12 т/партия</span></label>
-<label>Параметры электросети / привод<input id="power" name="power" data-clarity-mask="true" placeholder="например, 380 В 50 Гц или дизель" maxlength="220"><span aria-hidden="true" class="example">например, 380 В 50 Гц или дизель</span></label>
-<label>Страна и город / порт доставки<input id="destination" name="destination" data-clarity-mask="true" placeholder="например, Алматы, Ташкент, Новороссийск" maxlength="220"><span aria-hidden="true" class="example">например, Алматы, Ташкент, Новороссийск</span></label>
-<label>Ваше имя<input id="name" name="name" data-clarity-mask="true" placeholder="Имя и фамилия" maxlength="220"></label>
-<label>Email или WhatsApp для ответа<input id="reply" name="reply" data-clarity-mask="true" placeholder="Куда направить расчёт" maxlength="220" required></label>
-<label class="wide">Комментарий по проекту<textarea id="notes" name="notes" data-clarity-mask="true" placeholder="Высота цеха, влажность зерна, источник тепла для сушилки, нужные запчасти" rows="4" maxlength="1000"></textarea></label>
-<div class="wide"><p hidden id="invalid" role="alert" data-default-msg="Пожалуйста, укажите email или номер WhatsApp, чтобы мы могли направить расчёт.">Пожалуйста, укажите email или номер WhatsApp, чтобы мы могли направить расчёт.</p>
-<button type="submit" class="btn primary">Отправить заявку<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></button>
+<form id="inquiry" action="/api/inquiry.php" method="post" novalidate data-clarity-mask="true"
+ data-subject-prefix="GRAINVAL · Запрос КП (RU)" data-sending-label="Отправка заявки..."
+ data-rate-limit-msg="Too many submissions from this connection. Please wait a few minutes or contact sales@grainval.com or WhatsApp +86 175 0399 6333." data-retry-msg="Please wait a second and click Send again to confirm your request.">
+<input type="hidden" id="page_url" name="page_url" data-clarity-mask="true">
+<input type="hidden" id="page_lang" name="page_lang" value="ru" data-clarity-mask="true">
+<input type="hidden" id="inferred_product" name="inferred_product" data-clarity-mask="true">
+<input type="hidden" id="form_loaded_at" name="form_loaded_at" data-clarity-mask="true">
+<label class="hp-field" hidden aria-hidden="true">Website<input id="website_hp" name="website_hp" type="text" tabindex="-1" autocomplete="off" data-clarity-mask="true"></label>
+<label class="wide">Ваше имя<input id="name" name="name" type="text" autocomplete="name" data-clarity-mask="true" placeholder="Имя и фамилия" maxlength="220"></label>
+<label>Email<input id="email" name="email" type="email" autocomplete="email" aria-describedby="contact-hint" data-clarity-mask="true" placeholder="name@company.com" maxlength="254"></label>
+<label>WhatsApp / Телефон<input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" aria-describedby="contact-hint" data-clarity-mask="true" maxlength="64"></label>
+<p class="wide" id="contact-hint" aria-live="polite" data-error="Пожалуйста, укажите email или номер WhatsApp, чтобы мы могли направить расчёт.">Пожалуйста, укажите email или номер WhatsApp, чтобы мы могли направить расчёт.</p>
+<label class="wide">Комментарий по проекту<textarea id="message" name="message" data-clarity-mask="true" placeholder="Высота цеха, влажность зерна, источник тепла для сушилки, нужные запчасти" rows="4" maxlength="2000"></textarea></label>
+<div class="wide inquiry-send">
+<p hidden id="invalid" role="alert" tabindex="-1"></p>
+<button type="submit" class="btn primary" data-clarity-mask="true"><span>Отправить заявку</span><svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></button>
 <p class="note">Заявка отправляется напрямую на sales@grainval.com. При необходимости вы также можете отправить её через почту, WhatsApp или скопировать текст.</p></div>
 </form>
-<div id="prepared" hidden tabindex="-1" data-success-heading="Заявка принята" data-success-msg="Ваша заявка зарегистрирована под номером {id}. Отдел продаж ответит в течение 24–48 часов." data-fallback-heading="Ваша заявка готова" data-fallback-msg="Прямая отправка сейчас недоступна. Отправьте готовую заявку через Email, WhatsApp или скопируйте текст ниже."><h2>Ваша заявка готова</h2><p id="inquiry-status" class="inquiry-status" role="status" hidden></p><pre data-clarity-mask="true"></pre>
-<div class="actions"><a id="email" class="btn primary">Отправить по Email<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><a id="whatsapp" class="btn">Отправить в WhatsApp<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a>
-<button type="button" id="copy" class="btn outline" data-copy="Скопировать текст" data-copied="Скопировано">Скопировать текст</button><button type="button" id="modify">Изменить данные</button></div></div>
+<div id="prepared" data-clarity-mask="true" hidden tabindex="-1" data-success-heading="Заявка принята" data-success-msg="Ваша заявка зарегистрирована под номером {id}. Отдел продаж ответит в течение 24–48 часов." data-fallback-heading="Ваша заявка готова" data-fallback-msg="Прямая отправка сейчас недоступна. Отправьте готовую заявку через Email, WhatsApp или скопируйте текст ниже."><h2>Ваша заявка готова</h2><p id="inquiry-status" class="inquiry-status" role="status" hidden></p><pre data-clarity-mask="true"></pre>
+<div class="actions"><a id="fallback-email" data-clarity-mask="true" class="btn primary">Отправить по Email<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><a id="fallback-whatsapp" data-clarity-mask="true" class="btn">Отправить в WhatsApp<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a>
+<button type="button" data-clarity-mask="true" id="copy" class="btn outline" data-copy="Скопировать текст" data-copied="Скопировано">Скопировать текст</button><button type="button" data-clarity-mask="true" id="modify">Изменить данные</button></div></div>
 </div>
 <aside><h2>Прямые контакты</h2><small>Email</small><a href="mailto:sales@grainval.com">sales@grainval.com</a><small>Телефон</small><a href="tel:+8617503996333">+86 175 0399 6333</a><small>WhatsApp</small><a href="https://wa.me/8617503996333">+86 175 0399 6333</a><small>Производственная база</small><address>Синъян, Чжэнчжоу, провинция Хэнань, Китай</address>
 <div class="steps">

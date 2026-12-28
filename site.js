@@ -18,13 +18,12 @@
    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
   }
  }
- const qcQuote=one('.qc-quote[href="#inquiry"]');
- if(qcQuote)qcQuote.addEventListener('click',event=>{
+ for(const link of many('a[href="#inquiry"]'))link.addEventListener('click',event=>{
   const target=one('#prepared:not([hidden])')||one('#inquiry');
   if(!target)return;
   event.preventDefault();
   target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
-  if(target.id==='inquiry')one('#selection')?.focus({preventScroll:true});
+  if(target.id==='inquiry')one('#name')?.focus({preventScroll:true});
   else target.focus({preventScroll:true});
  });
 })();
@@ -68,134 +67,149 @@
  };
  const form=q('#inquiry');
  if(!form)return;
- const value=k=>(params.get(k)||'').trim().slice(0,220);
- const crop=q('#crop'),raw=value('crop'),out=value('output');
- q('#selection').value=['model','solution','topic'].map(value).filter(Boolean).join(' · ');
- if(raw){
-  const match=Array.from(crop.options).find(o=>(o.value&&o.value.toLowerCase()===raw.toLowerCase())||(o.dataset.crop&&o.dataset.crop.toLowerCase()===raw.toLowerCase()));
-  const fallbackKey=/^pulses|lentil/i.test(raw)?'Pulses / Lentils':/sunflower|pumpkin/i.test(raw)?'Sunflower / Pumpkin Seeds':'Other / Multiple';
-  const fallbackOpt=Array.from(crop.options).find(o=>o.value===fallbackKey||o.dataset.crop===fallbackKey);
-  crop.value=match?.value||fallbackOpt?.value||'';
-  if(!match&&fallbackKey==='Other / Multiple')q('#notes').value='Raw crop · '+raw;
- }
- if(out)q('#notes').value=[q('#notes').value,'Input & Output · '+out].filter(Boolean).join('\n');
 
- const preview=q('#prepared'),text=q('#prepared pre'),copy=q('#copy');
- const invalid=q('#invalid'),statusBox=q('#inquiry-status'),heading=q('#prepared h2');
- const submitBtn=form.querySelector('button[type="submit"], button:not([type])');
- const defaultBtnHTML=submitBtn?submitBtn.innerHTML:'';
- const lang=(document.documentElement.lang||'en').toLowerCase();
+ const fields=form.elements;
+ const email=fields.email,phone=fields.whatsapp;
+ const hint=q('#contact-hint'),defaultHint=hint.textContent;
+ const preview=q('#prepared'),invalid=q('#invalid'),statusBox=q('#inquiry-status');
+ const submitBtn=form.querySelector('[type="submit"]'),label=submitBtn.querySelector('span');
+ const defaultLabel=label.textContent;
+ const copy=q('#copy'),text=q('#prepared pre');
+ const online=/^https?:$/.test(location.protocol);
+
+ // Page context is never copied into the buyer's message or analytics.
+ function inferProduct(){
+  for(const key of ['model','product','solution','topic']){
+   const value=params.get(key)?.trim();
+   if(value&&!/[\x00-\x1f\x7f]/.test(value))return value.slice(0,160);
+  }
+  if(document.referrer&&online){
+   const ref=new URL(document.referrer);
+   if(ref.origin===location.origin)return ref.pathname.match(/\/products\/(gv-[a-z0-9-]+)\/?$/i)?.[1].toUpperCase()||'';
+  }
+  return '';
+ }
+ fields.page_url.value=online?location.origin+location.pathname:q('link[rel="canonical"]').href;
+ fields.page_lang.value=document.documentElement.lang||'en';
+ fields.inferred_product.value=inferProduct();
+ fields.form_loaded_at.value=Date.now();
 
  function show(ready){
   form.hidden=ready;preview.hidden=!ready;
-  (ready?preview:q('#selection')).focus({preventScroll:true});
+  (ready?preview:fields.namedItem('name')).focus({preventScroll:true});
   form.parentElement.scrollIntoView({block:'start'});
  }
 
- function buildFallbackLinks(rows,summary){
-  text.textContent=summary;
-  const subject=[form.dataset.subjectPrefix||'GRAINVAL · Inquiry',q('#selection').value.trim()].filter(Boolean).join(' · ');
-  q('#email').href='mailto:sales@grainval.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(rows.join('\r\n'));
-  q('#whatsapp').href='https://wa.me/8617503996333?text='+encodeURIComponent(summary);
-  copy.textContent=copy.dataset.copy||'Copy summary';
- }
-
- function showFallback(rows,summary,reasonText){
-  buildFallbackLinks(rows,summary);
-  if(heading)heading.textContent=preview.dataset.fallbackHeading||heading.textContent;
-  if(statusBox){
-   statusBox.className='inquiry-status is-fallback';
-   statusBox.textContent=reasonText||preview.dataset.fallbackMsg||'Direct submission is unavailable right now. Use Email, WhatsApp, or Copy summary below.';
-   statusBox.hidden=false;
+ function showResult(ok,id){
+  const heading=q('#prepared h2');
+  heading.hidden=ok&&!preview.dataset.successHeading;
+  heading.textContent=(ok?preview.dataset.successHeading:preview.dataset.fallbackHeading)||'';
+  statusBox.className='inquiry-status '+(ok?'is-success':'is-fallback');
+  statusBox.textContent=ok?preview.dataset.successMsg.replace('{id}',id):preview.dataset.fallbackMsg;
+  statusBox.hidden=false;
+  const mail=q('#fallback-email'),wa=q('#fallback-whatsapp');
+  for(const el of [text,copy,mail,wa])el.hidden=ok;
+  if(ok){
+   text.textContent='';
+   mail.removeAttribute('href');
+   wa.removeAttribute('href');
+  }else{
+   const rows=all('#inquiry label:not(.hp-field)').map(item=>{
+    const value=item.querySelector('input,textarea').value.trim();
+    return value?item.firstChild.textContent+' · '+value:'';
+   }).filter(Boolean);
+   text.textContent=rows.join('\n');
+   const subject=[form.dataset.subjectPrefix,fields.inferred_product.value].filter(Boolean).join(' · ');
+   mail.href='mailto:sales@grainval.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(rows.join('\r\n'));
+   wa.href='https://wa.me/8617503996333?text='+encodeURIComponent(text.textContent);
+   copy.textContent=copy.dataset.copy;
   }
   show(true);
  }
 
+ function contactError(badEmail,badPhone){
+  hint.textContent=hint.dataset.error;
+  hint.classList.add('error');
+  if(badEmail)email.setAttribute('aria-invalid','true');
+  if(badPhone)phone.setAttribute('aria-invalid','true');
+  (badEmail?email:phone).focus();
+ }
+
+ form.oninput=()=>{
+  invalid.hidden=true;
+  hint.textContent=defaultHint;
+  hint.classList.remove('error');
+  for(const field of [email,phone])field.removeAttribute('aria-invalid');
+ };
+
  form.onsubmit=async event=>{
   event.preventDefault();
-  const replyVal=(q('#reply')?.value||'').trim();
-  if(replyVal.length<3){
-   invalid.textContent=invalid.dataset.defaultMsg||invalid.textContent;
-   invalid.hidden=false;
-   q('#reply').focus();
-   return;
-  }
+  if(submitBtn.disabled)return;
   invalid.hidden=true;
-  const rows=all('#inquiry label:not(.hp-field)').map(label=>{
-   const ctrl=label.querySelector('input,select,textarea');
-   const v=ctrl?ctrl.value.trim():'';
-   return v?label.firstChild.textContent+' · '+v:'';
-  }).filter(Boolean);
-  const summary=rows.join('\n');
-
-  if(location.protocol!=='http:'&&location.protocol!=='https:'){
-   showFallback(rows,summary);
+  const address=email.value.trim(),number=phone.value.replace(/[\u00a0\u202f]/g,' ').trim();
+  const missing=!address&&!number;
+  const badEmail=missing||!!address&&(
+   !email.validity.valid||!/^.{1,64}@[^@]+\.[a-z][a-z0-9-]*$/i.test(address)||/^\.|\.\.|\.@/.test(address)
+  );
+  const badPhone=missing||!!number&&(!/^\+?[0-9 ().\/-]+$/.test(number)||number.replace(/\D/g,'').length<6);
+  if(badEmail||badPhone){
+   contactError(badEmail,badPhone);
    return;
   }
-
-  const payload={
-   lang,
-   page_url:location.origin+location.pathname,
-   selection:(q('#selection')?.value||'').trim(),
-   crop:(q('#crop')?.value||'').trim(),
-   capacity:(q('#capacity')?.value||'').trim(),
-   power:(q('#power')?.value||'').trim(),
-   destination:(q('#destination')?.value||'').trim(),
-   name:(q('#name')?.value||'').trim(),
-   reply:replyVal,
-   notes:(q('#notes')?.value||'').trim(),
-   website_hp:(q('#website_hp')?.value||'').trim()
-  };
-
-  if(submitBtn){
-   submitBtn.disabled=true;
-   submitBtn.textContent=form.dataset.sendingLabel||'Sending inquiry...';
+  if(!online){
+   showResult(false);
+   return;
   }
+  const payload=Object.fromEntries(new FormData(form));
+  submitBtn.disabled=true;
+  label.textContent=form.dataset.sendingLabel;
+  let trackLead=false;
   const ctrl=new AbortController();
   const timer=setTimeout(()=>ctrl.abort(),12000);
   try{
-   const resp=await fetch('/api/inquiry.php',{
+   const resp=await fetch(form.action,{
     method:'POST',
     headers:{'Content-Type':'application/json','Accept':'application/json'},
     body:JSON.stringify(payload),
     signal:ctrl.signal
    });
-   let data=null;
-   try{data=await resp.json();}catch{}
-   if(resp.ok&&data&&data.ok){
-    buildFallbackLinks(rows,summary);
-    if(heading)heading.textContent=preview.dataset.successHeading||'Inquiry received';
-    if(statusBox){
-     const tpl=preview.dataset.successMsg||'Your inquiry has been recorded under reference {id}.';
-     statusBox.className='inquiry-status is-success';
-     statusBox.textContent=data.id?tpl.replace('{id}',data.id):(data.message||tpl);
-     statusBox.hidden=false;
-    }
-    if(typeof window.gvTrack==='function'){
-     window.gvTrack('form_submit',{form_id:'inquiry',crop_selected:payload.crop||'unspecified'});
-     window.gvTrack('generate_lead',{form_id:'inquiry',crop_selected:payload.crop||'unspecified'});
-    }
-    show(true);
-   }else if(resp.status===422||resp.status===429){
-    invalid.textContent=(data&&data.message)||(resp.status===429?(form.dataset.rateLimitMsg||'Too many submissions. Please wait 15 minutes.'):invalid.dataset.defaultMsg);
+   const data=await resp.json().catch(()=>null);
+   const fast=resp.status===422&&(data?.code==='fast_submit'||data?.message===form.dataset.retryMsg);
+   if(resp.status===200&&data?.ok===true){
+    showResult(true,data.id);
+    trackLead=!payload.website_hp;
+   }else if(resp.status===429||fast){
+    invalid.textContent=resp.status===429?form.dataset.rateLimitMsg:form.dataset.retryMsg;
+    invalid.lang='en';
     invalid.hidden=false;
-    q('#reply').focus();
+    invalid.focus({preventScroll:true});
+    invalid.scrollIntoView({block:'center'});
+    if(resp.status===422&&Number.isSafeInteger(data.server_time_ms)){
+     // Restore a missing or future timestamp without resetting an ordinary retry.
+     const loaded=fields.form_loaded_at.value;
+     if(!/^[1-9]\d{12}$/.test(loaded)||Number(loaded)>data.server_time_ms){
+      fields.form_loaded_at.value=data.server_time_ms;
+     }
+    }
+   }else if(resp.status===422){
+    contactError(!!address,!!number);
    }else{
-    showFallback(rows,summary);
+    showResult(false);
    }
   }catch{
-   showFallback(rows,summary);
+   showResult(false);
   }finally{
    clearTimeout(timer);
-   if(submitBtn){
-    submitBtn.disabled=false;
-    submitBtn.innerHTML=defaultBtnHTML;
-   }
+   submitBtn.disabled=false;
+   label.textContent=defaultLabel;
+  }
+  if(trackLead&&typeof window.gvTrack==='function'){
+   window.gvTrack('form_submit',{form_id:'inquiry'});
+   window.gvTrack('generate_lead',{form_id:'inquiry'});
   }
  };
 
- form.oninput=()=>{invalid.hidden=true};
- q('#modify').onclick=()=>{if(statusBox)statusBox.hidden=true;show(false)};
+ q('#modify').onclick=()=>show(false);
  copy.setAttribute('aria-live','polite');
  copy.onclick=async()=>{
   try{await navigator.clipboard.writeText(text.textContent)}

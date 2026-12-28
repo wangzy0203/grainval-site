@@ -27,8 +27,8 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../media/type.css">
 <link rel="stylesheet" href="../../base.css">
-<link rel="stylesheet" href="../../site.css?v=20261223-c1">
-<script defer src="../../site.js?v=20261223-c1"></script>
+<link rel="stylesheet" href="../../site.css?v=20261228-f4">
+<script defer src="../../site.js?v=20261228-f4"></script>
 <script defer src="../../analytics.js?v=20261223-c1"></script>
 <script type="application/ld+json">
 {
@@ -85,29 +85,31 @@
 </svg>
 <header id="top"><a href="../../fr/" class="logo" aria-label="GRAINVAL Accueil"><img src="../../media/primary-horizontal-light.svg" width="200" height="64" alt="GRAINVAL" decoding="async"></a><nav id="nav"><a href="../../fr/products/">Équipements</a><a href="../../fr/contact/" aria-current="page">Contact & Devis</a><a href="../../demos/">Démos 2D (EN)</a><a href="../../guides/">Guides (EN)</a><span class="lang-switch" aria-label="Langue"><a href="../../contact/" lang="en" hreflang="en">EN</a><a href="../../ru/contact/" lang="ru" hreflang="ru">RU</a><a href="../../fr/contact/" lang="fr" hreflang="fr" aria-current="true">FR</a></span></nav><a href="#inquiry" class="btn quote">Demander un devis<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><button id="menu" aria-expanded="false" aria-label="Ouvrir le menu" data-open-label="Ouvrir le menu" data-close-label="Fermer le menu" aria-controls="nav"><svg aria-hidden="true"><use href="#bars"/></svg></button></header>
 <main>
-<section class="band white"><div class="bound">
+<section class="band white contact-page"><div class="bound">
 <div class="crumb" aria-label="Fil d'Ariane"><a href="../">Accueil (FR)</a> / Contact &amp; Devis</div>
-<small class="mark">Contact &amp; Devis</small>
 <h1>Demander un devis</h1>
-<p>Indiquez votre culture, la capacité souhaitée, votre alimentation électrique ou diesel et le port de destination. Envoyez votre demande directement à notre équipe commerciale, ou via e-mail et WhatsApp.</p>
 <div class="inquiry"><div>
-<form id="inquiry" action="/api/inquiry.php" method="post" data-clarity-mask="true" data-subject-prefix="GRAINVAL · Demande de devis (FR)" data-sending-label="Envoi en cours..." data-rate-limit-msg="Trop de demandes depuis cette connexion. Veuillez patienter 15 minutes ou écrire directement à sales@grainval.com.">
-<label class="hp-field" aria-hidden="true">Website<input id="website_hp" name="website_hp" type="text" tabindex="-1" autocomplete="off" data-clarity-mask="true"></label>
-<label class="wide">Machine ou ligne souhaitée<input id="selection" name="selection" data-clarity-mask="true" placeholder="ex. GV-RM15T, GV-MG05, GV-SHP25 ou Catalogue" maxlength="220"><span aria-hidden="true" class="example">ex. GV-RM15T, GV-MG05, GV-SHP25 ou Catalogue</span></label>
-<label>Culture principale<select id="crop" name="crop" data-clarity-mask="true"><option value="">Sélectionner une culture</option><option data-crop="Paddy">Paddy / Riz</option><option data-crop="Maize">Maïs</option><option data-crop="Peanuts">Arachides</option><option data-crop="Wheat">Blé</option><option data-crop="Pulses / Lentils">Légumineuses / Lentilles</option><option data-crop="Sunflower / Pumpkin Seeds">Graines de tournesol / courge</option><option data-crop="Other / Multiple">Autre / Plusieurs cultures</option></select></label>
-<label>Capacité cible<input id="capacity" name="capacity" data-clarity-mask="true" placeholder="ex. 600–800 kg/h, 15 t/j ou 10 t/lot" maxlength="220"><span aria-hidden="true" class="example">ex. 600–800 kg/h, 15 t/j ou 10 t/lot</span></label>
-<label>Alimentation électrique / moteur<input id="power" name="power" data-clarity-mask="true" placeholder="ex. 380V 50Hz, 220V 60Hz ou Diesel" maxlength="220"><span aria-hidden="true" class="example">ex. 380V 50Hz, 220V 60Hz ou Diesel</span></label>
-<label>Pays et port de destination<input id="destination" name="destination" data-clarity-mask="true" placeholder="ex. Dakar, Abidjan, Lomé, Douala" maxlength="220"><span aria-hidden="true" class="example">ex. Dakar, Abidjan, Lomé, Douala</span></label>
-<label>Votre nom<input id="name" name="name" data-clarity-mask="true" placeholder="Nom complet" maxlength="220"></label>
-<label>E-mail ou WhatsApp<input id="reply" name="reply" data-clarity-mask="true" placeholder="Coordonnées pour notre réponse" maxlength="220" required></label>
-<label class="wide">Précisions sur le projet<textarea id="notes" name="notes" data-clarity-mask="true" placeholder="Hauteur d'atelier, humidité du grain, foyer biomasse, pièces d'usure ou conteneur mixte" rows="4" maxlength="1000"></textarea></label>
-<div class="wide"><p hidden id="invalid" role="alert" data-default-msg="Veuillez indiquer votre adresse e-mail ou votre numéro WhatsApp pour recevoir notre devis.">Veuillez indiquer votre adresse e-mail ou votre numéro WhatsApp pour recevoir notre devis.</p>
-<button type="submit" class="btn primary">Envoyer la demande<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></button>
-<p class="note">Votre demande est transmise directement à sales@grainval.com. Vous pouvez aussi l'envoyer par e-mail, WhatsApp ou copier le récapitulatif.</p></div>
+<form id="inquiry" action="/api/inquiry.php" method="post" novalidate data-clarity-mask="true"
+ data-subject-prefix="GRAINVAL · Demande de devis (FR)" data-sending-label="Envoi en cours..."
+ data-rate-limit-msg="Too many submissions from this connection. Please wait a few minutes or contact sales@grainval.com or WhatsApp +86 175 0399 6333." data-retry-msg="Please wait a second and click Send again to confirm your request.">
+<input type="hidden" id="page_url" name="page_url" data-clarity-mask="true">
+<input type="hidden" id="page_lang" name="page_lang" value="fr" data-clarity-mask="true">
+<input type="hidden" id="inferred_product" name="inferred_product" data-clarity-mask="true">
+<input type="hidden" id="form_loaded_at" name="form_loaded_at" data-clarity-mask="true">
+<label class="hp-field" hidden aria-hidden="true">Website<input id="website_hp" name="website_hp" type="text" tabindex="-1" autocomplete="off" data-clarity-mask="true"></label>
+<label class="wide">Votre nom<input id="name" name="name" type="text" autocomplete="name" data-clarity-mask="true" placeholder="Nom complet" maxlength="220"></label>
+<label>E-mail<input id="email" name="email" type="email" autocomplete="email" aria-describedby="contact-hint" data-clarity-mask="true" placeholder="name@company.com" maxlength="254"></label>
+<label>WhatsApp / Téléphone<input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" aria-describedby="contact-hint" data-clarity-mask="true" maxlength="64"></label>
+<p class="wide" id="contact-hint" aria-live="polite" data-error="Veuillez indiquer votre adresse e-mail ou votre numéro WhatsApp pour recevoir notre devis.">Veuillez indiquer votre adresse e-mail ou votre numéro WhatsApp pour recevoir notre devis.</p>
+<label class="wide">Précisions sur le projet<textarea id="message" name="message" data-clarity-mask="true" placeholder="Hauteur d&#x27;atelier, humidité du grain, foyer biomasse, pièces d&#x27;usure ou conteneur mixte" rows="4" maxlength="2000"></textarea></label>
+<div class="wide inquiry-send">
+<p hidden id="invalid" role="alert" tabindex="-1"></p>
+<button type="submit" class="btn primary" data-clarity-mask="true"><span>Envoyer la demande</span><svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></button>
+<p class="note">Votre demande est transmise directement à sales@grainval.com. Vous pouvez aussi l&#x27;envoyer par e-mail, WhatsApp ou copier le récapitulatif.</p></div>
 </form>
-<div id="prepared" hidden tabindex="-1" data-success-heading="Demande bien reçue" data-success-msg="Votre demande a été enregistrée sous la référence {id}. Notre équipe commerciale répond sous 24 à 48 heures." data-fallback-heading="Récapitulatif de votre demande" data-fallback-msg="L'envoi direct est indisponible pour le moment. Utilisez les boutons E-mail, WhatsApp ou Copier le résumé ci-dessous."><h2>Récapitulatif de votre demande</h2><p id="inquiry-status" class="inquiry-status" role="status" hidden></p><pre data-clarity-mask="true"></pre>
-<div class="actions"><a id="email" class="btn primary">Envoyer par e-mail<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><a id="whatsapp" class="btn">Envoyer sur WhatsApp<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a>
-<button type="button" id="copy" class="btn outline" data-copy="Copier le résumé" data-copied="Copié">Copier le résumé</button><button type="button" id="modify">Modifier</button></div></div>
+<div id="prepared" data-clarity-mask="true" hidden tabindex="-1" data-success-heading="Demande bien reçue" data-success-msg="Votre demande a été enregistrée sous la référence {id}. Notre équipe commerciale répond sous 24 à 48 heures." data-fallback-heading="Récapitulatif de votre demande" data-fallback-msg="L'envoi direct est indisponible pour le moment. Utilisez les boutons E-mail, WhatsApp ou Copier le résumé ci-dessous."><h2>Récapitulatif de votre demande</h2><p id="inquiry-status" class="inquiry-status" role="status" hidden></p><pre data-clarity-mask="true"></pre>
+<div class="actions"><a id="fallback-email" data-clarity-mask="true" class="btn primary">Envoyer par e-mail<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a><a id="fallback-whatsapp" data-clarity-mask="true" class="btn">Envoyer sur WhatsApp<svg aria-hidden="true" class="ne"><use href="#arrow"/></svg></a>
+<button type="button" data-clarity-mask="true" id="copy" class="btn outline" data-copy="Copier le résumé" data-copied="Copié">Copier le résumé</button><button type="button" data-clarity-mask="true" id="modify">Modifier</button></div></div>
 </div>
 <aside><h2>Contact direct</h2><small>E-mail</small><a href="mailto:sales@grainval.com">sales@grainval.com</a><small>Téléphone</small><a href="tel:+8617503996333">+86 175 0399 6333</a><small>WhatsApp</small><a href="https://wa.me/8617503996333">+86 175 0399 6333</a><small>Base de fabrication</small><address>Xingyang, Zhengzhou, Henan, Chine</address>
 <div class="steps">

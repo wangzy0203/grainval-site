@@ -177,11 +177,13 @@ dd{margin:0;font-weight:750}
 .faq details:last-child{border-bottom:1px solid var(--rule)}
 .faq summary{padding-block:26px}
 .faq summary:after{color:var(--ochre)}
-.inquiry{margin-top:38px;grid-template-columns:1.75fr 1fr}
+.contact-page{padding-top:clamp(18px,2.2vw,40px)}
+.contact-page .crumb{margin-bottom:12px}
+.inquiry{margin-top:32px;grid-template-columns:1.75fr 1fr}
 .inquiry form{padding:0;grid-template-columns:repeat(2,minmax(0,1fr))}
 .wide{grid-column:1/-1}
-.inquiry input,select,textarea{width:100%;background:#fbfaf7;border:1px solid #bdbdb7;color:var(--ink);padding:13px 14px;margin-top:8px;display:block;border-radius:4px;font:500 16px/1.5 Arial,sans-serif;resize:vertical}
-.inquiry input:focus,select:focus,textarea:focus{background:#fff}
+.inquiry input:not([type=hidden]),.inquiry textarea{width:100%;background:#fbfaf7;border:1px solid #bdbdb7;color:var(--ink);padding:13px 14px;margin-top:8px;display:block;border-radius:4px;font:500 16px/1.5 Arial,sans-serif;resize:vertical}
+.inquiry input:focus,.inquiry textarea:focus{background:#fff}
 .inquiry ::placeholder{color:#696b6d;font-size:14px}
 .inquiry label{font-weight:740}
 .inquiry aside{padding:clamp(24px,2.8vw,44px);background:var(--bone)}
@@ -191,7 +193,14 @@ dd{margin:0;font-weight:750}
 address{font-style:normal;margin-top:8px}
 .steps article{margin-top:26px}
 .steps h3{font-size:19px}
-#invalid{color:#952b12}
+#inquiry{scroll-margin-top:20px}
+#contact-hint{margin:-12px 0 0;font-size:14px;color:var(--muted);line-height:1.5}
+#invalid,#contact-hint.error{color:#952b12}
+#invalid{margin:0 0 16px;font-size:15px;line-height:1.5}
+#inquiry [aria-invalid=true]{border-color:#952b12}
+.inquiry-send{width:100%}
+.inquiry-send .btn{min-width:190px}
+.inquiry-send p.note{margin:12px 0 0}
 #prepared pre{white-space:pre-wrap;font:500 16px/1.8 Manrope,Arial,sans-serif;background:var(--bone);padding:24px}
 .inquiry>div{scroll-margin-top:24px}
 .lost{min-height:60svh;display:grid;align-items:center}
@@ -261,9 +270,17 @@ address{font-style:normal;margin-top:8px}
  .workflow h3{font-size:17px;margin-top:12px}
  .workflow p{font-size:14px;margin-top:8px}
  .stats div{font-size:13px}
- .inquiry form{gap:18px}
- .inquiry{margin-top:28px}
- .inquiry aside{margin-top:20px}
+ .contact-page{padding-top:14px}
+ .contact-page .crumb{margin-bottom:8px}
+ .inquiry form{gap:14px}
+ .inquiry{margin-top:22px}
+ .inquiry input:not([type=hidden]),.inquiry textarea{margin-top:6px;padding:10px 12px}
+ .inquiry textarea{height:98px}
+ #contact-hint{margin-top:-5px;font-size:13px}
+ #invalid{font-size:14px;line-height:1.4;margin-bottom:10px}
+ .inquiry-send .btn{width:100%;justify-content:center}
+ .inquiry-send p.note{margin-top:10px;font-size:13px}
+ .inquiry aside{margin-top:34px}
  .inquiry aside a{font-size:16px}
  .faq summary{padding-block:18px}
  .faq details[open]::details-content{max-height:1000px}
@@ -276,13 +293,6 @@ address{font-style:normal;margin-top:8px}
  .gallery .btn{padding-inline:10px;gap:7px;font-size:12px}
  .stats b{font-size:20px}
  .inside .btn{font-size:13px}
-}
-/* Let long examples wrap below narrow controls. */
-.inquiry label{container-type:inline-size}
-.example{display:none}
-@container (max-width:365px){
- .inquiry input:has(+.example)::placeholder{color:transparent}
- input:placeholder-shown+.example{display:block;margin-top:5px;color:var(--muted);font:400 14px/1.42 Arial,sans-serif}
 }
 .listing{padding-top:clamp(26px,3.2vw,58px);padding-bottom:clamp(24px,2vw,36px)}
 .listing h1+p{margin-block:12px}
